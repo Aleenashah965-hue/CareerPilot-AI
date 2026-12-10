@@ -1,0 +1,981 @@
+{
+ "_note": "Hours are rough estimates for a beginner studying part-time. URLs point to official/trusted platforms; verify before the final demo because sites reorganise.",
+ "resources": {
+  "Python": {
+   "topic": "Python fundamentals: syntax, data types, functions, OOP basics",
+   "difficulty": "Beginner",
+   "hours": 25,
+   "resources": [
+    {
+     "title": "Python (course)",
+     "platform": "Kaggle Learn",
+     "url": "https://www.kaggle.com/learn/python",
+     "free": true
+    },
+    {
+     "title": "Python Tutorial",
+     "platform": "Official documentation",
+     "url": "https://docs.python.org/3/tutorial/",
+     "free": true
+    },
+    {
+     "title": "Scientific Computing with Python",
+     "platform": "freeCodeCamp",
+     "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/",
+     "free": true
+    }
+   ]
+  },
+  "Mathematics": {
+   "topic": "Core maths for AI: algebra, calculus and optimisation basics",
+   "difficulty": "Intermediate",
+   "hours": 30,
+   "resources": [
+    {
+     "title": "Mathematics (all levels)",
+     "platform": "Khan Academy",
+     "url": "https://www.khanacademy.org/math",
+     "free": true
+    },
+    {
+     "title": "Mathematics for Machine Learning Specialization (Imperial College London)",
+     "platform": "Coursera",
+     "url": "https://www.coursera.org/specializations/mathematics-machine-learning",
+     "free": false
+    }
+   ]
+  },
+  "Machine Learning": {
+   "topic": "Machine learning fundamentals: supervised/unsupervised learning, overfitting, evaluation",
+   "difficulty": "Intermediate",
+   "hours": 40,
+   "resources": [
+    {
+     "title": "Intro to Machine Learning",
+     "platform": "Kaggle Learn",
+     "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+     "free": true
+    },
+    {
+     "title": "Machine Learning Specialization (DeepLearning.AI & Stanford)",
+     "platform": "Coursera",
+     "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+     "free": false
+    },
+    {
+     "title": "scikit-learn User Guide",
+     "platform": "Official documentation",
+     "url": "https://scikit-learn.org/stable/user_guide.html",
+     "free": true
+    }
+   ]
+  },
+  "Deep Learning": {
+   "topic": "Neural networks, CNNs, training and regularisation",
+   "difficulty": "Advanced",
+   "hours": 45,
+   "resources": [
+    {
+     "title": "Intro to Deep Learning",
+     "platform": "Kaggle Learn",
+     "url": "https://www.kaggle.com/learn/intro-to-deep-learning",
+     "free": true
+    },
+    {
+     "title": "Deep Learning Specialization (DeepLearning.AI)",
+     "platform": "Coursera",
+     "url": "https://www.coursera.org/specializations/deep-learning",
+     "free": false
+    }
+   ]
+  },
+  "NLP": {
+   "topic": "Natural language processing: tokenisation, embeddings, text classification",
+   "difficulty": "Advanced",
+   "hours": 30,
+   "resources": [
+    {
+     "title": "Natural Language Processing",
+     "platform": "Kaggle Learn",
+     "url": "https://www.kaggle.com/learn/natural-language-processing",
+     "free": true
+    },
+    {
+     "title": "NLP Course",
+     "platform": "Hugging Face",
+     "url": "https://huggingface.co/learn/nlp-course",
+     "free": true
+    },
+    {
+     "title": "Advanced NLP with spaCy",
+     "platform": "spaCy",
+     "url": "https://course.spacy.io/",
+     "free": true
+    }
+   ]
+  },
+  "TensorFlow": {
+   "topic": "Building and training models with TensorFlow/Keras",
+   "difficulty": "Intermediate",
+   "hours": 25,
+   "resources": [
+    {
+     "title": "TensorFlow Tutorials",
+     "platform": "Official documentation",
+     "url": "https://www.tensorflow.org/tutorials",
+     "free": true
+    }
+   ]
+  },
+  "PyTorch": {
+   "topic": "Building and training models with PyTorch",
+   "difficulty": "Intermediate",
+   "hours": 25,
+   "resources": [
+    {
+     "title": "Learn the Basics",
+     "platform": "Official documentation",
+     "url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
+     "free": true
+    }
+   ]
+  },
+  "Data Structures": {
+   "topic": "Arrays, linked lists, stacks, queues, trees, hash tables, graphs",
+   "difficulty": "Intermediate",
+   "hours": 35,
+   "resources": [
+    {
+     "title": "Data Structures and Algorithms Specialization (UC San Diego)",
+     "platform": "Coursera",
+     "url": "https://www.coursera.org/specializations/data-structures-algorithms",
+     "free": false
+    },
+    {
+     "title": "VisuAlgo \u2013 visualising data structures and algorithms",
+     "platform": "VisuAlgo",
+     "url": "https://visualgo.net/",
+     "free": true
+    }
+   ]
+  },
+  "Algorithms": {
+   "topic": "Sorting, searching, recursion, complexity analysis",
+   "difficulty": "Intermediate",
+   "hours": 30,
+   "resources": [
+    {
+     "title": "Data Structures and Algorithms Specialization (UC San Diego)",
+     "platform": "Coursera",
+     "url": "https://www.coursera.org/specializations/data-structures-algorithms",
+     "free": false
+    },
+    {
+     "title": "VisuAlgo",
+     "platform": "VisuAlgo",
+     "url": "https://visualgo.net/",
+     "free": true
+    }
+   ]
+  },
+  "Problem Solving": {
+   "topic": "Daily coding practice and structured problem-solving",
+   "difficulty": "Beginner",
+   "hours": 20,
+   "resources": [
+    {
+     "title": "LeetCode Explore",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/explore/",
+     "free": true
+    },
+    {
+     "title": "Python practice domain",
+     "platform": "HackerRank",
+     "url": "https://www.hackerrank.com/domains/python",
+     "free": true
+    }
+   ]
+  },
+  "NumPy": {
+   "topic": "N-dimensional arrays, broadcasting, vectorised operations",
+   "difficulty": "Beginner",
+   "hours": 10,
+   "resources": [
+    {
+     "title": "NumPy: the absolute basics for beginners",
+     "platform": "Official documentation",
+     "url": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+     "free": true
+    },
+    {
+     "title": "Learn NumPy",
+     "platform": "numpy.org",
+     "url": "https://numpy.org/learn/",
+     "free": true
+    }
+   ]
+  },
+  "Pandas": {
+   "topic": "DataFrames: selecting, grouping, merging and cleaning data",
+   "difficulty": "Beginner",
+   "hours": 12,
+   "resources": [
+    {
+     "title": "Pandas",
+     "platform": "Kaggle Learn",
+     "url": "https://www.kaggle.com/learn/pandas",
+     "free": true
+    },
+    {
+     "title": "Getting started tutorials",
+     "platform": "Official documentation",
+     "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
+     "free": true
+    }
+   ]
+  },
+  "Git": {
+   "topic": "Git basics: commits, branches, merging, remotes",
+   "difficulty": "Beginner",
+   "hours": 8,
+   "resources": [
+    {
+     "title": "Pro Git (book)",
+     "platform": "git-scm.com",
+     "url": "https://git-scm.com/book/en/v2",
+     "free": true
+    },
+    {
+     "title": "GitHub Skills",
+     "platform": "GitHub",
+     "url": "https://skills.github.com/",
+     "free": true
+    }
+   ]
+  },
+  "GitHub": {
+   "topic": "Collaboration with GitHub: pull requests, issues, actions",
+   "difficulty": "Beginner",
+   "hours": 6,
+   "resources": [
+    {
+     "title": "GitHub Skills",
+     "platform": "GitHub",
+     "url": "https://skills.github.com/",
+     "free": true
+    }
+   ]
+  },
+  "Statistics": {
+   "topic": "Descriptive and inferential statistics, hypothesis testing",
+   "difficulty": "Intermediate",
+   "hours": 30,
+   "resources": [
+    {
+     "title": "Statistics and probability",
+     "platform": "Khan Academy",
+     "url": "https://www.khanacademy.org/math/statistics-probability",
+     "free": true
+    },
+    {
+     "title": "OpenIntro Statistics (free textbook)",
+     "platform": "OpenIntro",
+     "url": "https://www.openintro.org/book/os/",
+     "free": true
+    }
+   ]
+  },
+  "Linear Algebra": {
+   "topic": "Vectors, matrices, eigenvalues and their use in ML",
+   "difficulty": "Intermediate",
+   "hours": 25,
+   "resources": [
+    {
+     "title": "Linear algebra",
+     "platform": "Khan Academy",
+     "url": "https://www.khanacademy.org/math/linear-algebra",
+     "free": true
+    },
+    {
+     "title": "Essence of Linear Algebra",
+     "platform": "3Blue1Brown",
+     "url": "https://www.3blue1brown.com/topics/linear-algebra",
+     "free": true
+    },
+    {
+     "title": "18.06 Linear Algebra",
+     "platform": "MIT OpenCourseWare",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+     "free": true
+    }
+   ]
+  },
+  "Probability": {
+   "topic": "Probability rules, distributions and Bayes' theorem",
+   "difficulty": "Intermediate",
+   "hours": 15,
+   "resources": [
+    {
+     "title": "Statistics and probability",
+     "platform": "Khan Academy",
+     "url": "https://www.khanacademy.org/math/statistics-probability",
+     "free": true
+    }
+   ]
+  },
+  "Scikit-learn": {
+   "topic": "Training, tuning and pipelines with scikit-learn",
+   "difficulty": "Intermediate",
+   "hours": 20,
+   "resources": [
+    {
+     "title": "Intermediate Machine Learning",
+     "platform": "Kaggle Learn",
+     "url": "https://www.kaggle.com/learn/intermediate-machine-learning",
+     "free": true
+    },
+    {
+     "title": "scikit-learn User Guide",
+     "platform": "Official documentation",
+     "url": "https://scikit-learn.org/stable/user_guide.html",
+     "free": true
+    }
+   ]
+  },
+  "Model Evaluation": {
+   "topic": "Metrics, cross-validation and hyper-parameter tuning",
+   "difficulty": "Intermediate",
+   "hours": 12,
+   "resources": [
+    {
+     "title": "Model evaluation",
+     "platform": "Official documentation",
+     "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+     "free": true
+    },
+    {
+     "title": "Cross-validation",
+     "platform": "Official documentation",
+     "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+     "free": true
+    }
+   ]
+  },
+  "Feature Engineering": {
+   "topic": "Creating and selecting features that improve models",
+   "difficulty": "Intermediate",
+   "hours": 12,
+   "resources": [
+    {
+     "title": "Feature Engineering",
+     "platform": "Kaggle Learn",
+     "url": "https://www.kaggle.com/learn/feature-engineering",
+     "free": true
+    }
+   ]
+  },
+  "Data Cleaning": {
+   "topic": "Handling missing values, outliers, inconsistent data",
+   "difficulty": "Beginner",
+   "hours": 8,
+   "resources": [
+    {
+     "title": "Data Cleaning",
+     "platform": "Kaggle Learn",
+     "url": "https://www.kaggle.com/learn/data-cleaning",
+     "free": true
+    }
+   ]
+  },
+  "Data Visualization": {
+   "topic": "Charts that communicate: matplotlib, seaborn, dashboards",
+   "difficulty": "Beginner",
+   "hours": 10,
+   "resources": [
+    {
+     "title": "Data Visualization",
+     "platform": "Kaggle Learn",
+     "url": "https://www.kaggle.com/learn/data-visualization",
+     "free": true
+    },
+    {
+     "title": "Matplotlib documentation",
+     "platform": "Official documentation",
+     "url": "https://matplotlib.org/stable/tutorials/index.html",
+     "free": true
+    }
+   ]
+  },
+  "Matplotlib": {
+   "topic": "Plotting with matplotlib",
+   "difficulty": "Beginner",
+   "hours": 8,
+   "resources": [
+    {
+     "title": "Matplotlib tutorials",
+     "platform": "Official documentation",
+     "url": "https://matplotlib.org/stable/tutorials/index.html",
+     "free": true
+    }
+   ]
+  },
+  "SQL": {
+   "topic": "Querying with SELECT, JOIN, GROUP BY, subqueries",
+   "difficulty": "Beginner",
+   "hours": 20,
+   "resources": [
+    {
+     "title": "Intro to SQL",
+     "platform": "Kaggle Learn",
+     "url": "https://www.kaggle.com/learn/intro-to-sql",
+     "free": true
+    },
+    {
+     "title": "Advanced SQL",
+     "platform": "Kaggle Learn",
+     "url": "https://www.kaggle.com/learn/advanced-sql",
+     "free": true
+    },
+    {
+     "title": "SQLBolt interactive lessons",
+     "platform": "SQLBolt",
+     "url": "https://sqlbolt.com/",
+     "free": true
+    }
+   ]
+  },
+  "Excel": {
+   "topic": "Formulas, pivot tables, charts and data cleaning in Excel",
+   "difficulty": "Beginner",
+   "hours": 15,
+   "resources": [
+    {
+     "title": "Excel video training",
+     "platform": "Microsoft Support",
+     "url": "https://support.microsoft.com/en-us/office/excel-video-training-9bc05390-e94c-46af-a5b3-d7c22f6990bb",
+     "free": true
+    },
+    {
+     "title": "Excel formulas and functions",
+     "platform": "ExcelJet",
+     "url": "https://exceljet.net/",
+     "free": true
+    }
+   ]
+  },
+  "Power BI": {
+   "topic": "Power BI Desktop: modelling, DAX basics, dashboards",
+   "difficulty": "Intermediate",
+   "hours": 20,
+   "resources": [
+    {
+     "title": "Get started with Power BI Desktop",
+     "platform": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/power-bi/fundamentals/desktop-getting-started",
+     "free": true
+    },
+    {
+     "title": "Power BI training",
+     "platform": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/training/powerplatform/power-bi/",
+     "free": true
+    }
+   ]
+  },
+  "Tableau": {
+   "topic": "Tableau dashboards and calculated fields",
+   "difficulty": "Intermediate",
+   "hours": 18,
+   "resources": [
+    {
+     "title": "Tableau free training videos",
+     "platform": "Tableau",
+     "url": "https://www.tableau.com/learn/training",
+     "free": true
+    }
+   ]
+  },
+  "HTML": {
+   "topic": "Semantic HTML5 structure, forms, accessibility",
+   "difficulty": "Beginner",
+   "hours": 10,
+   "resources": [
+    {
+     "title": "HTML reference and guides",
+     "platform": "MDN Web Docs",
+     "url": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+     "free": true
+    },
+    {
+     "title": "freeCodeCamp curriculum",
+     "platform": "freeCodeCamp",
+     "url": "https://www.freecodecamp.org/learn",
+     "free": true
+    }
+   ]
+  },
+  "CSS": {
+   "topic": "CSS layout: flexbox, grid, responsive styling",
+   "difficulty": "Beginner",
+   "hours": 15,
+   "resources": [
+    {
+     "title": "CSS reference and guides",
+     "platform": "MDN Web Docs",
+     "url": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+     "free": true
+    }
+   ]
+  },
+  "JavaScript": {
+   "topic": "JavaScript fundamentals, DOM, async programming",
+   "difficulty": "Intermediate",
+   "hours": 35,
+   "resources": [
+    {
+     "title": "JavaScript guide",
+     "platform": "MDN Web Docs",
+     "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+     "free": true
+    },
+    {
+     "title": "The Modern JavaScript Tutorial",
+     "platform": "javascript.info",
+     "url": "https://javascript.info/",
+     "free": true
+    }
+   ]
+  },
+  "Responsive Design": {
+   "topic": "Mobile-first and responsive layouts",
+   "difficulty": "Beginner",
+   "hours": 8,
+   "resources": [
+    {
+     "title": "Learn Responsive Design",
+     "platform": "web.dev",
+     "url": "https://web.dev/learn/design/",
+     "free": true
+    }
+   ]
+  },
+  "Bootstrap": {
+   "topic": "Bootstrap 5 grid, components and utilities",
+   "difficulty": "Beginner",
+   "hours": 8,
+   "resources": [
+    {
+     "title": "Bootstrap 5 documentation",
+     "platform": "Official documentation",
+     "url": "https://getbootstrap.com/docs/5.3/getting-started/introduction/",
+     "free": true
+    }
+   ]
+  },
+  "Flask": {
+   "topic": "Flask web apps, templates, forms, databases",
+   "difficulty": "Intermediate",
+   "hours": 20,
+   "resources": [
+    {
+     "title": "Flask Tutorial",
+     "platform": "Official documentation",
+     "url": "https://flask.palletsprojects.com/en/stable/tutorial/",
+     "free": true
+    }
+   ]
+  },
+  "Django": {
+   "topic": "Django models, views, templates, admin",
+   "difficulty": "Intermediate",
+   "hours": 30,
+   "resources": [
+    {
+     "title": "Writing your first Django app",
+     "platform": "Official documentation",
+     "url": "https://docs.djangoproject.com/en/stable/intro/tutorial01/",
+     "free": true
+    }
+   ]
+  },
+  "Node.js": {
+   "topic": "Node.js runtime, modules, building servers",
+   "difficulty": "Intermediate",
+   "hours": 20,
+   "resources": [
+    {
+     "title": "Introduction to Node.js",
+     "platform": "Official documentation",
+     "url": "https://nodejs.org/en/learn/getting-started/introduction-to-nodejs",
+     "free": true
+    }
+   ]
+  },
+  "PHP": {
+   "topic": "PHP basics and server-side scripting",
+   "difficulty": "Beginner",
+   "hours": 20,
+   "resources": [
+    {
+     "title": "PHP Manual: Getting started",
+     "platform": "Official documentation",
+     "url": "https://www.php.net/manual/en/getting-started.php",
+     "free": true
+    }
+   ]
+  },
+  "REST APIs": {
+   "topic": "Designing and consuming REST APIs",
+   "difficulty": "Intermediate",
+   "hours": 12,
+   "resources": [
+    {
+     "title": "REST API tutorial",
+     "platform": "RESTfulAPI.net",
+     "url": "https://restfulapi.net/",
+     "free": true
+    }
+   ]
+  },
+  "React": {
+   "topic": "React components, state, hooks",
+   "difficulty": "Intermediate",
+   "hours": 30,
+   "resources": [
+    {
+     "title": "Learn React",
+     "platform": "Official documentation",
+     "url": "https://react.dev/learn",
+     "free": true
+    }
+   ]
+  },
+  "Networking": {
+   "topic": "TCP/IP, DNS, HTTP, routing and switching basics",
+   "difficulty": "Beginner",
+   "hours": 30,
+   "resources": [
+    {
+     "title": "Cisco Networking Academy",
+     "platform": "Cisco",
+     "url": "https://www.netacad.com/",
+     "free": true
+    },
+    {
+     "title": "Cloudflare Learning Center",
+     "platform": "Cloudflare",
+     "url": "https://www.cloudflare.com/learning/",
+     "free": true
+    },
+    {
+     "title": "Professor Messer training videos",
+     "platform": "Professor Messer",
+     "url": "https://www.professormesser.com/",
+     "free": true
+    }
+   ]
+  },
+  "Network Security": {
+   "topic": "Firewalls, IDS/IPS, VPNs, segmentation",
+   "difficulty": "Intermediate",
+   "hours": 25,
+   "resources": [
+    {
+     "title": "Cybersecurity courses",
+     "platform": "Cisco Networking Academy",
+     "url": "https://www.netacad.com/",
+     "free": true
+    },
+    {
+     "title": "Cloudflare Learning Center",
+     "platform": "Cloudflare",
+     "url": "https://www.cloudflare.com/learning/",
+     "free": true
+    }
+   ]
+  },
+  "Linux": {
+   "topic": "Linux command line, file system, permissions, processes",
+   "difficulty": "Beginner",
+   "hours": 20,
+   "resources": [
+    {
+     "title": "Linux Journey",
+     "platform": "Linux Journey",
+     "url": "https://linuxjourney.com/",
+     "free": true
+    },
+    {
+     "title": "Introduction to Linux",
+     "platform": "Linux Foundation (edX)",
+     "url": "https://training.linuxfoundation.org/training/introduction-to-linux/",
+     "free": true
+    }
+   ]
+  },
+  "Shell Scripting": {
+   "topic": "Bash scripting for automation",
+   "difficulty": "Beginner",
+   "hours": 12,
+   "resources": [
+    {
+     "title": "Bash Reference Manual",
+     "platform": "GNU",
+     "url": "https://www.gnu.org/software/bash/manual/bash.html",
+     "free": true
+    },
+    {
+     "title": "Linux Journey",
+     "platform": "Linux Journey",
+     "url": "https://linuxjourney.com/",
+     "free": true
+    }
+   ]
+  },
+  "Security Fundamentals": {
+   "topic": "CIA triad, threats, controls, risk basics",
+   "difficulty": "Beginner",
+   "hours": 20,
+   "resources": [
+    {
+     "title": "Security, Compliance and Identity Fundamentals",
+     "platform": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/",
+     "free": true
+    },
+    {
+     "title": "Learning paths",
+     "platform": "TryHackMe",
+     "url": "https://tryhackme.com/",
+     "free": false
+    }
+   ]
+  },
+  "Cryptography": {
+   "topic": "Symmetric/asymmetric encryption, hashing, TLS",
+   "difficulty": "Intermediate",
+   "hours": 20,
+   "resources": [
+    {
+     "title": "Cryptography I (Stanford)",
+     "platform": "Coursera",
+     "url": "https://www.coursera.org/learn/crypto",
+     "free": false
+    },
+    {
+     "title": "Cryptography",
+     "platform": "Khan Academy",
+     "url": "https://www.khanacademy.org/computing/computer-science/cryptography",
+     "free": true
+    }
+   ]
+  },
+  "Vulnerability Assessment": {
+   "topic": "Scanning, triage and reporting vulnerabilities",
+   "difficulty": "Intermediate",
+   "hours": 20,
+   "resources": [
+    {
+     "title": "Web Security Testing Guide",
+     "platform": "OWASP",
+     "url": "https://owasp.org/www-project-web-security-testing-guide/",
+     "free": true
+    },
+    {
+     "title": "Hands-on labs",
+     "platform": "TryHackMe",
+     "url": "https://tryhackme.com/",
+     "free": false
+    }
+   ]
+  },
+  "SIEM": {
+   "topic": "Log analysis and security monitoring with a SIEM",
+   "difficulty": "Intermediate",
+   "hours": 20,
+   "resources": [
+    {
+     "title": "Free Splunk training",
+     "platform": "Splunk",
+     "url": "https://www.splunk.com/en_us/training/free-courses/overview.html",
+     "free": true
+    }
+   ]
+  },
+  "Incident Response": {
+   "topic": "Incident handling lifecycle: detect, contain, eradicate, recover",
+   "difficulty": "Intermediate",
+   "hours": 15,
+   "resources": [
+    {
+     "title": "Computer Security Incident Handling Guide (SP 800-61)",
+     "platform": "NIST",
+     "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+     "free": true
+    }
+   ]
+  },
+  "OWASP": {
+   "topic": "OWASP Top 10 web application risks",
+   "difficulty": "Intermediate",
+   "hours": 15,
+   "resources": [
+    {
+     "title": "OWASP Top Ten",
+     "platform": "OWASP",
+     "url": "https://owasp.org/www-project-top-ten/",
+     "free": true
+    },
+    {
+     "title": "Web Security Academy",
+     "platform": "PortSwigger",
+     "url": "https://portswigger.net/web-security",
+     "free": true
+    }
+   ]
+  },
+  "Penetration Testing": {
+   "topic": "Ethical hacking methodology and tooling",
+   "difficulty": "Advanced",
+   "hours": 40,
+   "resources": [
+    {
+     "title": "Web Security Academy",
+     "platform": "PortSwigger",
+     "url": "https://portswigger.net/web-security",
+     "free": true
+    },
+    {
+     "title": "Hands-on labs",
+     "platform": "TryHackMe",
+     "url": "https://tryhackme.com/",
+     "free": false
+    }
+   ]
+  },
+  "Ethical Hacking": {
+   "topic": "Ethical hacking methodology",
+   "difficulty": "Advanced",
+   "hours": 40,
+   "resources": [
+    {
+     "title": "Web Security Academy",
+     "platform": "PortSwigger",
+     "url": "https://portswigger.net/web-security",
+     "free": true
+    }
+   ]
+  },
+  "AWS": {
+   "topic": "Core AWS services: EC2, S3, IAM, VPC",
+   "difficulty": "Intermediate",
+   "hours": 30,
+   "resources": [
+    {
+     "title": "AWS Skill Builder",
+     "platform": "AWS Skill Builder",
+     "url": "https://skillbuilder.aws/",
+     "free": true
+    },
+    {
+     "title": "Getting started with AWS",
+     "platform": "AWS",
+     "url": "https://aws.amazon.com/getting-started/",
+     "free": true
+    }
+   ]
+  },
+  "Azure": {
+   "topic": "Core Azure concepts and services",
+   "difficulty": "Intermediate",
+   "hours": 25,
+   "resources": [
+    {
+     "title": "Azure Fundamentals: cloud concepts",
+     "platform": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/training/paths/azure-fundamentals-describe-cloud-concepts/",
+     "free": true
+    }
+   ]
+  },
+  "Google Cloud": {
+   "topic": "Core Google Cloud services",
+   "difficulty": "Intermediate",
+   "hours": 25,
+   "resources": [
+    {
+     "title": "Google Cloud Skills Boost",
+     "platform": "Google Cloud Skills Boost",
+     "url": "https://www.cloudskillsboost.google/",
+     "free": true
+    }
+   ]
+  },
+  "Docker": {
+   "topic": "Containers, images, Dockerfile, compose",
+   "difficulty": "Intermediate",
+   "hours": 12,
+   "resources": [
+    {
+     "title": "Get started with Docker",
+     "platform": "Official documentation",
+     "url": "https://docs.docker.com/get-started/",
+     "free": true
+    }
+   ]
+  },
+  "Kubernetes": {
+   "topic": "Pods, deployments, services, scaling",
+   "difficulty": "Advanced",
+   "hours": 25,
+   "resources": [
+    {
+     "title": "Kubernetes Basics tutorial",
+     "platform": "Official documentation",
+     "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/",
+     "free": true
+    }
+   ]
+  },
+  "CI/CD": {
+   "topic": "Continuous integration and delivery pipelines",
+   "difficulty": "Intermediate",
+   "hours": 12,
+   "resources": [
+    {
+     "title": "GitHub Actions documentation",
+     "platform": "GitHub Docs",
+     "url": "https://docs.github.com/en/actions",
+     "free": true
+    }
+   ]
+  },
+  "Terraform": {
+   "topic": "Infrastructure as code with Terraform",
+   "difficulty": "Advanced",
+   "hours": 18,
+   "resources": [
+    {
+     "title": "Terraform tutorials",
+     "platform": "HashiCorp",
+     "url": "https://developer.hashicorp.com/terraform/tutorials",
+     "free": true
+    }
+   ]
+  },
+  "Communication": {
+   "topic": "Clear written and spoken communication, presenting technical ideas",
+   "difficulty": "Beginner",
+   "hours": 12,
+   "resources": [
+    {
+     "title": "Improving Communication Skills (Wharton)",
+     "platform": "Coursera",
+     "url": "https://www.coursera.org/learn/wharton-communication-skills",
+     "free": false
+    }
+   ]
+  }
+ }
+}

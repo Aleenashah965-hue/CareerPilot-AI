@@ -1,0 +1,735 @@
+{
+ "questions": [
+  {
+   "careers": [
+    "AI Engineer"
+   ],
+   "category": "Conceptual",
+   "difficulty": "Easy",
+   "skill": "Artificial Intelligence",
+   "question": "What is the difference between AI, machine learning and deep learning?",
+   "answer": "AI is the broad goal of making machines behave intelligently. Machine learning is a subset where systems learn patterns from data instead of being explicitly programmed. Deep learning is a subset of ML that uses multi-layer neural networks and is especially strong on images, audio and text.",
+   "id": 1
+  },
+  {
+   "careers": [
+    "AI Engineer",
+    "Machine Learning Engineer"
+   ],
+   "category": "Machine Learning",
+   "difficulty": "Medium",
+   "skill": "Deep Learning",
+   "question": "What is backpropagation and why is it needed?",
+   "answer": "Backpropagation computes the gradient of the loss with respect to every weight by applying the chain rule from the output layer backwards. Gradient descent then uses those gradients to update the weights, which is how a neural network learns.",
+   "id": 2
+  },
+  {
+   "careers": [
+    "AI Engineer",
+    "Machine Learning Engineer"
+   ],
+   "category": "Machine Learning",
+   "difficulty": "Medium",
+   "skill": "Deep Learning",
+   "question": "What are vanishing gradients and how can you reduce them?",
+   "answer": "In deep networks, gradients can shrink as they pass back through many layers (for example with sigmoid/tanh), so early layers barely learn. Common fixes are ReLU-type activations, careful weight initialisation, batch normalisation and residual connections.",
+   "id": 3
+  },
+  {
+   "careers": [
+    "AI Engineer"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "NLP",
+   "question": "How would you turn raw text into input a model can use?",
+   "answer": "Clean and tokenise the text, optionally remove stop-words or lemmatise, then convert tokens to numbers: TF-IDF vectors for classical models, or embeddings/subword token IDs for neural models. The same preprocessing must be applied at training and prediction time.",
+   "id": 4
+  },
+  {
+   "careers": [
+    "AI Engineer"
+   ],
+   "category": "Technical",
+   "difficulty": "Hard",
+   "skill": "TensorFlow",
+   "question": "How do you decide between TensorFlow and PyTorch for a project?",
+   "answer": "Both can train and deploy neural networks. PyTorch is popular in research for its flexible, Pythonic style; TensorFlow/Keras has mature deployment tooling (TF Serving, TFLite). In practice the decision depends on team experience, existing code and deployment target.",
+   "id": 5
+  },
+  {
+   "careers": [
+    "AI Engineer"
+   ],
+   "category": "Python",
+   "difficulty": "Medium",
+   "skill": "Python",
+   "question": "Write a Python function that returns the n-th Fibonacci number efficiently. What is its complexity?",
+   "answer": "Use an iterative loop: a, b = 0, 1; repeat n times: a, b = b, a + b; return a. That is O(n) time and O(1) memory. A naive recursive version is exponential, and memoisation (functools.lru_cache) brings recursion down to O(n).",
+   "id": 6
+  },
+  {
+   "careers": [
+    "AI Engineer"
+   ],
+   "category": "Conceptual",
+   "difficulty": "Medium",
+   "skill": "Computer Vision",
+   "question": "Why are convolutional neural networks better than fully connected networks for images?",
+   "answer": "Convolutions share weights across the image and look at small local regions, so they need far fewer parameters and capture spatial patterns such as edges and textures. Pooling adds some translation invariance.",
+   "id": 7
+  },
+  {
+   "careers": [
+    "AI Engineer"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "Data Structures",
+   "question": "When would you use a hash map instead of a list?",
+   "answer": "A hash map gives average O(1) lookup, insert and delete by key, while searching an unsorted list is O(n). Use it for counting, caching, de-duplication and fast membership checks, at the cost of extra memory and no inherent ordering by value.",
+   "id": 8
+  },
+  {
+   "careers": [
+    "Machine Learning Engineer"
+   ],
+   "category": "Machine Learning",
+   "difficulty": "Easy",
+   "skill": "Machine Learning",
+   "question": "Explain overfitting and three ways to reduce it.",
+   "answer": "Overfitting means the model memorises training data and performs poorly on unseen data. Reduce it with more data, regularisation (L1/L2, dropout), simpler models, early stopping and cross-validation to detect it.",
+   "id": 9
+  },
+  {
+   "careers": [
+    "Machine Learning Engineer",
+    "Data Scientist"
+   ],
+   "category": "Machine Learning",
+   "difficulty": "Medium",
+   "skill": "Model Evaluation",
+   "question": "Why is accuracy a poor metric on an imbalanced dataset? What would you use?",
+   "answer": "If 99% of samples are one class, predicting that class always gives 99% accuracy but is useless. Use precision, recall, F1, PR-AUC or ROC-AUC, and look at the confusion matrix; also consider class weights or resampling.",
+   "id": 10
+  },
+  {
+   "careers": [
+    "Machine Learning Engineer",
+    "Data Scientist"
+   ],
+   "category": "Machine Learning",
+   "difficulty": "Medium",
+   "skill": "Model Evaluation",
+   "question": "What is cross-validation and why use it?",
+   "answer": "K-fold cross-validation splits data into k parts, trains on k-1 and validates on the remaining part, rotating k times. The average score is a more reliable estimate of generalisation than a single train/test split.",
+   "id": 11
+  },
+  {
+   "careers": [
+    "Machine Learning Engineer",
+    "Data Scientist"
+   ],
+   "category": "Conceptual",
+   "difficulty": "Medium",
+   "skill": "Statistics",
+   "question": "Explain the bias-variance trade-off.",
+   "answer": "Bias is error from overly simple assumptions (underfitting); variance is error from sensitivity to training data (overfitting). Increasing model complexity lowers bias but raises variance, so the goal is a balance that minimises error on unseen data.",
+   "id": 12
+  },
+  {
+   "careers": [
+    "Machine Learning Engineer"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "Feature Engineering",
+   "question": "Give examples of feature engineering and why it matters.",
+   "answer": "Examples: encoding categories, scaling numeric features, extracting day-of-week from dates, creating ratios or interaction terms, and text vectorisation. Good features expose signal to the model and often improve results more than switching algorithms.",
+   "id": 13
+  },
+  {
+   "careers": [
+    "Machine Learning Engineer"
+   ],
+   "category": "Python",
+   "difficulty": "Medium",
+   "skill": "Scikit-learn",
+   "question": "How do you avoid data leakage when scaling features in scikit-learn?",
+   "answer": "Fit the scaler only on the training data, then transform both train and test. The cleanest way is a Pipeline (scaler + model) used inside cross_val_score or GridSearchCV so fitting happens inside each fold.",
+   "id": 14
+  },
+  {
+   "careers": [
+    "Machine Learning Engineer"
+   ],
+   "category": "Conceptual",
+   "difficulty": "Hard",
+   "skill": "Linear Algebra",
+   "question": "Where is linear algebra used in machine learning?",
+   "answer": "Data is stored as matrices and vectors; linear regression, PCA (eigenvectors/SVD), embeddings and neural-network layers are all matrix operations. Understanding it helps you reason about dimensionality, rank and optimisation.",
+   "id": 15
+  },
+  {
+   "careers": [
+    "Machine Learning Engineer"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "Docker",
+   "question": "Why would you package a model in a Docker container?",
+   "answer": "A container bundles the code, libraries and runtime so the model behaves the same on a laptop, a test server and production. It makes deployment reproducible and easy to scale.",
+   "id": 16
+  },
+  {
+   "careers": [
+    "Data Scientist"
+   ],
+   "category": "Conceptual",
+   "difficulty": "Easy",
+   "skill": "Statistics",
+   "question": "What is a p-value?",
+   "answer": "It is the probability of seeing results at least as extreme as the observed ones if the null hypothesis were true. A small p-value (commonly below 0.05) is evidence against the null, but it does not measure effect size or the probability that the hypothesis is true.",
+   "id": 17
+  },
+  {
+   "careers": [
+    "Data Scientist"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "Pandas",
+   "question": "In pandas, how would you find the average sales per region and sort the result?",
+   "answer": "df.groupby('region')['sales'].mean().sort_values(ascending=False). groupby splits the data, mean aggregates each group and sort_values orders the result.",
+   "id": 18
+  },
+  {
+   "careers": [
+    "Data Scientist",
+    "Data Analyst"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "SQL",
+   "question": "What is the difference between INNER JOIN and LEFT JOIN?",
+   "answer": "INNER JOIN returns only rows with a match in both tables. LEFT JOIN returns all rows from the left table, with NULLs where the right table has no match.",
+   "id": 19
+  },
+  {
+   "careers": [
+    "Data Scientist"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "Data Cleaning",
+   "question": "How do you handle missing values?",
+   "answer": "First understand why they are missing. Options include dropping rows/columns, imputing with mean/median/mode or a model, or adding a 'missing' indicator. Choose based on the amount missing and its impact, and impute using training data only.",
+   "id": 20
+  },
+  {
+   "careers": [
+    "Data Scientist"
+   ],
+   "category": "Conceptual",
+   "difficulty": "Medium",
+   "skill": "Statistics",
+   "question": "What does the central limit theorem say and why is it useful?",
+   "answer": "The distribution of sample means approaches a normal distribution as sample size grows, regardless of the original distribution (given finite variance). It underpins confidence intervals and many hypothesis tests.",
+   "id": 21
+  },
+  {
+   "careers": [
+    "Data Scientist"
+   ],
+   "category": "Python",
+   "difficulty": "Easy",
+   "skill": "NumPy",
+   "question": "What is the difference between a Python list and a NumPy array?",
+   "answer": "NumPy arrays store elements of one type in contiguous memory and support fast vectorised operations and broadcasting; lists are flexible but slower for numeric work.",
+   "id": 22
+  },
+  {
+   "careers": [
+    "Data Scientist"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "Data Visualization",
+   "question": "How would you choose the right chart for your data?",
+   "answer": "Match chart to question: line charts for trends over time, bar charts for category comparison, histograms for distributions, scatter plots for relationships. Keep it simple, label axes and avoid misleading scales.",
+   "id": 23
+  },
+  {
+   "careers": [
+    "Data Analyst"
+   ],
+   "category": "Technical",
+   "difficulty": "Easy",
+   "skill": "Excel",
+   "question": "What is a pivot table and when would you use one?",
+   "answer": "A pivot table summarises a large table by grouping and aggregating fields, for example total sales by region and month, without writing formulas. It is useful for quick exploration and reporting.",
+   "id": 24
+  },
+  {
+   "careers": [
+    "Data Analyst"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "SQL",
+   "question": "Write a query to find the top 5 customers by total order amount.",
+   "answer": "SELECT customer_id, SUM(amount) AS total FROM orders GROUP BY customer_id ORDER BY total DESC LIMIT 5; (use TOP 5 in SQL Server).",
+   "id": 25
+  },
+  {
+   "careers": [
+    "Data Analyst"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "SQL",
+   "question": "What is the difference between WHERE and HAVING?",
+   "answer": "WHERE filters individual rows before grouping; HAVING filters groups after aggregation (for example HAVING SUM(amount) > 1000).",
+   "id": 26
+  },
+  {
+   "careers": [
+    "Data Analyst"
+   ],
+   "category": "Conceptual",
+   "difficulty": "Easy",
+   "skill": "Data Visualization",
+   "question": "What makes a good dashboard?",
+   "answer": "It answers a specific business question, shows the key metrics first, uses suitable chart types, limits clutter, and allows filtering. The audience should understand it in seconds.",
+   "id": 27
+  },
+  {
+   "careers": [
+    "Data Analyst"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "Power BI",
+   "question": "What is the difference between a calculated column and a measure in Power BI?",
+   "answer": "A calculated column is computed row by row when data is loaded and stored in the model; a measure is calculated at query time based on filter context (for example totals changing with slicers).",
+   "id": 28
+  },
+  {
+   "careers": [
+    "Data Analyst"
+   ],
+   "category": "Conceptual",
+   "difficulty": "Medium",
+   "skill": "Statistics",
+   "question": "How do you detect and treat outliers?",
+   "answer": "Use box plots, z-scores or the IQR rule to detect them. Investigate first: they may be errors or real events. Then correct, cap, transform or keep them depending on the business context.",
+   "id": 29
+  },
+  {
+   "careers": [
+    "Data Analyst"
+   ],
+   "category": "Python",
+   "difficulty": "Easy",
+   "skill": "Python",
+   "question": "How can Python help automate a repetitive Excel report?",
+   "answer": "Read the data with pandas (read_excel), clean and aggregate it, and write the result with to_excel or openpyxl. A scheduled script then produces the same report every time without manual work.",
+   "id": 30
+  },
+  {
+   "careers": [
+    "Web Developer"
+   ],
+   "category": "Technical",
+   "difficulty": "Easy",
+   "skill": "HTML",
+   "question": "What is semantic HTML and why does it matter?",
+   "answer": "Semantic elements such as header, nav, main, article and footer describe meaning rather than appearance. They improve accessibility for screen readers, SEO and maintainability.",
+   "id": 31
+  },
+  {
+   "careers": [
+    "Web Developer"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "CSS",
+   "question": "Explain the difference between Flexbox and CSS Grid.",
+   "answer": "Flexbox lays items out in one dimension (a row or a column), while Grid handles two dimensions (rows and columns together). They are often combined: Grid for page layout, Flexbox for components.",
+   "id": 32
+  },
+  {
+   "careers": [
+    "Web Developer"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "JavaScript",
+   "question": "What is the difference between == and === in JavaScript?",
+   "answer": "== compares values after type coercion ('5' == 5 is true); === compares value and type without coercion ('5' === 5 is false). === is generally safer.",
+   "id": 33
+  },
+  {
+   "careers": [
+    "Web Developer"
+   ],
+   "category": "Technical",
+   "difficulty": "Hard",
+   "skill": "JavaScript",
+   "question": "Explain closures and give a use case.",
+   "answer": "A closure is a function that remembers variables from the scope where it was created, even after that scope has finished. Use cases include private state, counters and callbacks.",
+   "id": 34
+  },
+  {
+   "careers": [
+    "Web Developer"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "REST APIs",
+   "question": "What are the main HTTP methods in a REST API?",
+   "answer": "GET reads, POST creates, PUT replaces, PATCH partially updates and DELETE removes a resource. Responses use status codes such as 200, 201, 400, 401, 404 and 500.",
+   "id": 35
+  },
+  {
+   "careers": [
+    "Web Developer"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "Flask",
+   "question": "How does Flask handle routing and templates?",
+   "answer": "The @app.route decorator maps a URL to a view function, which returns a string or render_template(...). Jinja2 templates insert variables and support loops, conditionals and inheritance.",
+   "id": 36
+  },
+  {
+   "careers": [
+    "Web Developer"
+   ],
+   "category": "Conceptual",
+   "difficulty": "Medium",
+   "skill": "Responsive Design",
+   "question": "How do you make a site responsive?",
+   "answer": "Use a viewport meta tag, flexible layouts (flex/grid, relative units), media queries or a framework like Bootstrap's grid, and responsive images. Test on multiple screen sizes.",
+   "id": 37
+  },
+  {
+   "careers": [
+    "Web Developer"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "SQL",
+   "question": "How do you prevent SQL injection in a web app?",
+   "answer": "Never build queries by concatenating user input. Use parameterised queries or an ORM, validate input and apply least-privilege database accounts.",
+   "id": 38
+  },
+  {
+   "careers": [
+    "Cybersecurity Analyst"
+   ],
+   "category": "Conceptual",
+   "difficulty": "Easy",
+   "skill": "Security Fundamentals",
+   "question": "What is the CIA triad?",
+   "answer": "Confidentiality (only authorised people can read data), Integrity (data is not altered improperly) and Availability (systems and data are accessible when needed). Security controls are designed to protect these three properties.",
+   "id": 39
+  },
+  {
+   "careers": [
+    "Cybersecurity Analyst"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "Cryptography",
+   "question": "What is the difference between symmetric and asymmetric encryption?",
+   "answer": "Symmetric uses one shared secret key and is fast (AES). Asymmetric uses a public/private key pair (RSA, ECC) and solves key distribution. TLS combines both: asymmetric to exchange a key, symmetric for the data.",
+   "id": 40
+  },
+  {
+   "careers": [
+    "Cybersecurity Analyst"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "Networking",
+   "question": "What happens when you type a URL into a browser?",
+   "answer": "DNS resolves the domain to an IP, the browser opens a TCP connection, a TLS handshake secures it for HTTPS, an HTTP request is sent, the server responds and the browser renders the page.",
+   "id": 41
+  },
+  {
+   "careers": [
+    "Cybersecurity Analyst"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "OWASP",
+   "question": "Explain XSS and how to prevent it.",
+   "answer": "Cross-site scripting lets an attacker inject JavaScript that runs in other users' browsers. Prevent it with output encoding, input validation, a Content Security Policy and avoiding unsafe DOM methods.",
+   "id": 42
+  },
+  {
+   "careers": [
+    "Cybersecurity Analyst"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "Network Security",
+   "question": "What is the difference between an IDS and an IPS?",
+   "answer": "An intrusion detection system monitors traffic and alerts; an intrusion prevention system sits inline and can also block malicious traffic.",
+   "id": 43
+  },
+  {
+   "careers": [
+    "Cybersecurity Analyst"
+   ],
+   "category": "Conceptual",
+   "difficulty": "Medium",
+   "skill": "Incident Response",
+   "question": "Describe the phases of incident response.",
+   "answer": "Preparation, detection and analysis, containment, eradication, recovery, and lessons learned (as in NIST SP 800-61).",
+   "id": 44
+  },
+  {
+   "careers": [
+    "Cybersecurity Analyst"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "Vulnerability Assessment",
+   "question": "What is the difference between a vulnerability assessment and penetration testing?",
+   "answer": "A vulnerability assessment identifies and ranks known weaknesses, usually with scanners. A penetration test actively tries to exploit them to show real impact. Assessments give breadth; pen tests give depth.",
+   "id": 45
+  },
+  {
+   "careers": [
+    "Cloud Engineer"
+   ],
+   "category": "Conceptual",
+   "difficulty": "Easy",
+   "skill": "AWS",
+   "question": "Explain IaaS, PaaS and SaaS with examples.",
+   "answer": "IaaS provides virtual infrastructure (AWS EC2), PaaS provides a managed platform for deploying code (Azure App Service), SaaS is complete software delivered online (Google Workspace). Responsibility shifts from you to the provider as you move towards SaaS.",
+   "id": 46
+  },
+  {
+   "careers": [
+    "Cloud Engineer"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "Docker",
+   "question": "What is the difference between a Docker image and a container?",
+   "answer": "An image is a read-only template containing the application and dependencies; a container is a running instance of an image with its own writable layer and process.",
+   "id": 47
+  },
+  {
+   "careers": [
+    "Cloud Engineer"
+   ],
+   "category": "Technical",
+   "difficulty": "Hard",
+   "skill": "Kubernetes",
+   "question": "What do Pods, Deployments and Services do in Kubernetes?",
+   "answer": "A Pod runs one or more containers. A Deployment manages replicas and rolling updates of Pods. A Service gives Pods a stable network endpoint and load-balances across them.",
+   "id": 48
+  },
+  {
+   "careers": [
+    "Cloud Engineer"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "CI/CD",
+   "question": "What is a CI/CD pipeline?",
+   "answer": "Continuous integration automatically builds and tests every code change; continuous delivery/deployment automatically releases passing builds. It reduces manual errors and speeds up releases.",
+   "id": 49
+  },
+  {
+   "careers": [
+    "Cloud Engineer"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "Terraform",
+   "question": "What is infrastructure as code and why use it?",
+   "answer": "Infrastructure is described in version-controlled files (for example Terraform) and created automatically. It makes environments reproducible, reviewable and quick to rebuild.",
+   "id": 50
+  },
+  {
+   "careers": [
+    "Cloud Engineer"
+   ],
+   "category": "Technical",
+   "difficulty": "Medium",
+   "skill": "Linux",
+   "question": "How would you check why a Linux server is slow?",
+   "answer": "Check CPU/memory with top or htop, disk with df and iostat, network with ss/netstat, and logs with journalctl or /var/log. Identify the bottleneck process, then fix or scale.",
+   "id": 51
+  },
+  {
+   "careers": [
+    "Cloud Engineer"
+   ],
+   "category": "Conceptual",
+   "difficulty": "Medium",
+   "skill": "Networking",
+   "question": "What is a VPC and what are subnets for?",
+   "answer": "A Virtual Private Cloud is an isolated virtual network in the cloud. Subnets split it into segments (public for internet-facing resources, private for databases) with route tables and security rules controlling traffic.",
+   "id": 52
+  },
+  {
+   "careers": [
+    "AI Engineer",
+    "Machine Learning Engineer",
+    "Data Scientist",
+    "Data Analyst",
+    "Web Developer",
+    "Cybersecurity Analyst",
+    "Cloud Engineer"
+   ],
+   "category": "HR",
+   "difficulty": "Easy",
+   "skill": "Communication",
+   "question": "Tell me about yourself.",
+   "answer": "Give a 1-minute summary: your degree and interests, two or three relevant skills or projects, and why this role interests you. Stay professional and end with what you want to learn or contribute.",
+   "id": 53
+  },
+  {
+   "careers": [
+    "AI Engineer",
+    "Machine Learning Engineer",
+    "Data Scientist",
+    "Data Analyst",
+    "Web Developer",
+    "Cybersecurity Analyst",
+    "Cloud Engineer"
+   ],
+   "category": "HR",
+   "difficulty": "Easy",
+   "skill": "Communication",
+   "question": "Why do you want this career?",
+   "answer": "Connect your interests and projects to the role, mention what you enjoy about the work, and show you understand what the job involves day to day rather than only its salary or popularity.",
+   "id": 54
+  },
+  {
+   "careers": [
+    "AI Engineer",
+    "Machine Learning Engineer",
+    "Data Scientist",
+    "Data Analyst",
+    "Web Developer",
+    "Cybersecurity Analyst",
+    "Cloud Engineer"
+   ],
+   "category": "HR",
+   "difficulty": "Medium",
+   "skill": "Teamwork",
+   "question": "Describe a time you worked in a team and faced a disagreement.",
+   "answer": "Use STAR (Situation, Task, Action, Result): explain the project, the disagreement, how you listened and found a compromise or tested both options, and what the team achieved.",
+   "id": 55
+  },
+  {
+   "careers": [
+    "AI Engineer",
+    "Machine Learning Engineer",
+    "Data Scientist",
+    "Data Analyst",
+    "Web Developer",
+    "Cybersecurity Analyst",
+    "Cloud Engineer"
+   ],
+   "category": "HR",
+   "difficulty": "Medium",
+   "skill": "Problem Solving",
+   "question": "Tell me about a difficult problem you solved.",
+   "answer": "Pick a real example, describe how you broke the problem down, what you tried, what finally worked and what you learned. Show your thinking process.",
+   "id": 56
+  },
+  {
+   "careers": [
+    "AI Engineer",
+    "Machine Learning Engineer",
+    "Data Scientist",
+    "Data Analyst",
+    "Web Developer",
+    "Cybersecurity Analyst",
+    "Cloud Engineer"
+   ],
+   "category": "HR",
+   "difficulty": "Easy",
+   "skill": "Communication",
+   "question": "What are your strengths and weaknesses?",
+   "answer": "Give strengths backed by examples. For a weakness, choose a genuine one that is not critical for the role and explain the concrete steps you are taking to improve it.",
+   "id": 57
+  },
+  {
+   "careers": [
+    "AI Engineer",
+    "Machine Learning Engineer",
+    "Data Scientist",
+    "Data Analyst",
+    "Web Developer",
+    "Cybersecurity Analyst",
+    "Cloud Engineer"
+   ],
+   "category": "HR",
+   "difficulty": "Medium",
+   "skill": "Leadership",
+   "question": "How do you handle deadlines and pressure?",
+   "answer": "Prioritise tasks, break work into milestones, communicate early if something is at risk, and ask for help when needed. Give a short example from a university project.",
+   "id": 58
+  },
+  {
+   "careers": [
+    "AI Engineer",
+    "Machine Learning Engineer",
+    "Data Scientist",
+    "Data Analyst",
+    "Web Developer",
+    "Cybersecurity Analyst",
+    "Cloud Engineer"
+   ],
+   "category": "Project",
+   "difficulty": "Medium",
+   "skill": "Communication",
+   "question": "Explain your Final Year Project to a non-technical person.",
+   "answer": "Describe the problem it solves, who uses it and the result, using everyday language and an analogy. Avoid jargon, then offer technical detail if asked.",
+   "id": 59
+  },
+  {
+   "careers": [
+    "AI Engineer",
+    "Machine Learning Engineer",
+    "Data Scientist",
+    "Data Analyst",
+    "Web Developer",
+    "Cybersecurity Analyst",
+    "Cloud Engineer"
+   ],
+   "category": "Project",
+   "difficulty": "Medium",
+   "skill": "Problem Solving",
+   "question": "What was the biggest technical challenge in your project and how did you solve it?",
+   "answer": "Name a specific challenge (for example messy data, a bug or performance), explain how you diagnosed it, the solution you chose and why, and what you would do differently.",
+   "id": 60
+  },
+  {
+   "careers": [
+    "AI Engineer",
+    "Machine Learning Engineer",
+    "Data Scientist",
+    "Data Analyst",
+    "Web Developer",
+    "Cybersecurity Analyst",
+    "Cloud Engineer"
+   ],
+   "category": "Project",
+   "difficulty": "Medium",
+   "skill": "Git",
+   "question": "How did you manage your project code and track changes?",
+   "answer": "Describe using Git/GitHub: regular commits with clear messages, branches for features, and merging after testing. Mention backups and how you would collaborate with teammates.",
+   "id": 61
+  }
+ ]
+}

@@ -1,0 +1,420 @@
+{
+ "careers": [
+  {
+   "name": "AI Engineer",
+   "icon": "bi-cpu",
+   "description": "Designs, builds and deploys AI systems: ML/DL models, NLP and vision pipelines.",
+   "required": [
+    {
+     "skill": "Python",
+     "weight": 3,
+     "why": "Primary language of the AI ecosystem."
+    },
+    {
+     "skill": "Mathematics",
+     "weight": 2,
+     "why": "Optimisation and model theory rest on maths."
+    },
+    {
+     "skill": "Machine Learning",
+     "weight": 3,
+     "why": "Core of every AI system."
+    },
+    {
+     "skill": "Deep Learning",
+     "weight": 3,
+     "why": "Modern AI (vision, language) is built on neural networks."
+    },
+    {
+     "skill": "NLP",
+     "weight": 2,
+     "why": "Text and language understanding is a common AI task."
+    },
+    {
+     "any_of": [
+      "TensorFlow",
+      "PyTorch"
+     ],
+     "label": "TensorFlow or PyTorch",
+     "weight": 3,
+     "why": "You need at least one deep-learning framework."
+    },
+    {
+     "skill": "Data Structures",
+     "weight": 2,
+     "why": "Efficient code and interview fundamentals."
+    },
+    {
+     "skill": "Problem Solving",
+     "weight": 2,
+     "why": "Debugging models and designing solutions."
+    },
+    {
+     "skill": "NumPy",
+     "weight": 2,
+     "why": "Numerical computing foundation."
+    },
+    {
+     "skill": "Git",
+     "weight": 1,
+     "why": "Version control for experiments and teamwork."
+    }
+   ]
+  },
+  {
+   "name": "Machine Learning Engineer",
+   "icon": "bi-diagram-3",
+   "description": "Builds, evaluates and productionises machine learning models.",
+   "required": [
+    {
+     "skill": "Python",
+     "weight": 3,
+     "why": "Main implementation language."
+    },
+    {
+     "skill": "Statistics",
+     "weight": 3,
+     "why": "Needed to evaluate and trust model results."
+    },
+    {
+     "skill": "Linear Algebra",
+     "weight": 2,
+     "why": "Underlies most ML algorithms."
+    },
+    {
+     "skill": "Machine Learning",
+     "weight": 3,
+     "why": "Core discipline."
+    },
+    {
+     "skill": "Scikit-learn",
+     "weight": 3,
+     "why": "Standard library for classical ML."
+    },
+    {
+     "skill": "Model Evaluation",
+     "weight": 3,
+     "why": "Choosing metrics, cross-validation, tuning."
+    },
+    {
+     "skill": "Feature Engineering",
+     "weight": 2,
+     "why": "Often matters more than the algorithm."
+    },
+    {
+     "skill": "Deep Learning",
+     "weight": 2,
+     "why": "Needed for modern ML roles."
+    },
+    {
+     "skill": "Pandas",
+     "weight": 2,
+     "why": "Data preparation."
+    },
+    {
+     "skill": "Git",
+     "weight": 1,
+     "why": "Reproducible work."
+    },
+    {
+     "skill": "Docker",
+     "weight": 1,
+     "why": "Packaging models for deployment."
+    }
+   ]
+  },
+  {
+   "name": "Data Scientist",
+   "icon": "bi-graph-up",
+   "description": "Extracts insight from data using statistics, ML and visualisation.",
+   "required": [
+    {
+     "skill": "Python",
+     "weight": 3,
+     "why": "Primary analysis language."
+    },
+    {
+     "skill": "SQL",
+     "weight": 3,
+     "why": "Data lives in databases."
+    },
+    {
+     "skill": "Statistics",
+     "weight": 3,
+     "why": "Foundation of valid conclusions."
+    },
+    {
+     "skill": "Pandas",
+     "weight": 3,
+     "why": "Data manipulation."
+    },
+    {
+     "skill": "NumPy",
+     "weight": 2,
+     "why": "Numerical computing."
+    },
+    {
+     "skill": "Data Visualization",
+     "weight": 2,
+     "why": "Communicating findings."
+    },
+    {
+     "skill": "Machine Learning",
+     "weight": 3,
+     "why": "Predictive modelling."
+    },
+    {
+     "skill": "Data Cleaning",
+     "weight": 2,
+     "why": "Real data is messy."
+    },
+    {
+     "skill": "Communication",
+     "weight": 2,
+     "why": "Explaining results to non-technical people."
+    }
+   ]
+  },
+  {
+   "name": "Data Analyst",
+   "icon": "bi-bar-chart-line",
+   "description": "Turns business data into reports and dashboards that support decisions.",
+   "required": [
+    {
+     "skill": "Excel",
+     "weight": 3,
+     "why": "The everyday analysis tool."
+    },
+    {
+     "skill": "SQL",
+     "weight": 3,
+     "why": "Querying business data."
+    },
+    {
+     "skill": "Python",
+     "weight": 2,
+     "why": "Automation and deeper analysis."
+    },
+    {
+     "any_of": [
+      "Power BI",
+      "Tableau"
+     ],
+     "label": "Power BI or Tableau",
+     "weight": 3,
+     "why": "Dashboarding tools used by most analytics teams."
+    },
+    {
+     "skill": "Statistics",
+     "weight": 2,
+     "why": "Interpreting data correctly."
+    },
+    {
+     "skill": "Data Visualization",
+     "weight": 3,
+     "why": "Presenting insights clearly."
+    },
+    {
+     "skill": "Data Cleaning",
+     "weight": 2,
+     "why": "Preparing data for reporting."
+    },
+    {
+     "skill": "Communication",
+     "weight": 2,
+     "why": "Presenting findings to stakeholders."
+    }
+   ]
+  },
+  {
+   "name": "Web Developer",
+   "icon": "bi-code-slash",
+   "description": "Builds responsive, database-backed websites and web applications.",
+   "required": [
+    {
+     "skill": "HTML",
+     "weight": 3,
+     "why": "Structure of every web page."
+    },
+    {
+     "skill": "CSS",
+     "weight": 3,
+     "why": "Styling and layout."
+    },
+    {
+     "skill": "JavaScript",
+     "weight": 3,
+     "why": "Browser interactivity."
+    },
+    {
+     "skill": "Responsive Design",
+     "weight": 2,
+     "why": "Sites must work on phones."
+    },
+    {
+     "any_of": [
+      "Bootstrap"
+     ],
+     "label": "Bootstrap or other CSS framework",
+     "weight": 1,
+     "why": "Speeds up UI work."
+    },
+    {
+     "any_of": [
+      "Flask",
+      "Django",
+      "Node.js",
+      "PHP"
+     ],
+     "label": "A backend framework (Flask, Django, Node.js or PHP)",
+     "weight": 3,
+     "why": "Server-side logic."
+    },
+    {
+     "skill": "SQL",
+     "weight": 2,
+     "why": "Persistent data."
+    },
+    {
+     "skill": "REST APIs",
+     "weight": 2,
+     "why": "Connecting front-end and back-end."
+    },
+    {
+     "skill": "Git",
+     "weight": 2,
+     "why": "Team workflow."
+    },
+    {
+     "skill": "React",
+     "weight": 1,
+     "why": "Popular front-end library."
+    }
+   ]
+  },
+  {
+   "name": "Cybersecurity Analyst",
+   "icon": "bi-shield-lock",
+   "description": "Monitors, detects and responds to security threats and vulnerabilities.",
+   "required": [
+    {
+     "skill": "Networking",
+     "weight": 3,
+     "why": "You cannot secure what you do not understand."
+    },
+    {
+     "skill": "Network Security",
+     "weight": 3,
+     "why": "Firewalls, IDS/IPS and segmentation."
+    },
+    {
+     "skill": "Linux",
+     "weight": 2,
+     "why": "Most security tooling runs on Linux."
+    },
+    {
+     "skill": "Security Fundamentals",
+     "weight": 3,
+     "why": "CIA triad, threats, controls."
+    },
+    {
+     "skill": "Cryptography",
+     "weight": 2,
+     "why": "Protecting data in transit and at rest."
+    },
+    {
+     "skill": "Vulnerability Assessment",
+     "weight": 2,
+     "why": "Finding weaknesses before attackers do."
+    },
+    {
+     "skill": "SIEM",
+     "weight": 2,
+     "why": "Monitoring and log analysis."
+    },
+    {
+     "skill": "Incident Response",
+     "weight": 2,
+     "why": "Handling breaches."
+    },
+    {
+     "skill": "OWASP",
+     "weight": 2,
+     "why": "Web application risks."
+    },
+    {
+     "skill": "Penetration Testing",
+     "weight": 1,
+     "why": "Offensive testing skills."
+    },
+    {
+     "skill": "Python",
+     "weight": 1,
+     "why": "Scripting and automation."
+    }
+   ]
+  },
+  {
+   "name": "Cloud Engineer",
+   "icon": "bi-cloud",
+   "description": "Designs, deploys and operates infrastructure on public cloud platforms.",
+   "required": [
+    {
+     "any_of": [
+      "AWS",
+      "Azure",
+      "Google Cloud"
+     ],
+     "label": "A major cloud platform (AWS, Azure or Google Cloud)",
+     "weight": 3,
+     "why": "Core platform knowledge."
+    },
+    {
+     "skill": "Linux",
+     "weight": 3,
+     "why": "Cloud servers run Linux."
+    },
+    {
+     "skill": "Networking",
+     "weight": 2,
+     "why": "VPCs, DNS, load balancing."
+    },
+    {
+     "skill": "Docker",
+     "weight": 3,
+     "why": "Container packaging."
+    },
+    {
+     "skill": "Kubernetes",
+     "weight": 2,
+     "why": "Container orchestration."
+    },
+    {
+     "skill": "CI/CD",
+     "weight": 2,
+     "why": "Automated delivery pipelines."
+    },
+    {
+     "skill": "Terraform",
+     "weight": 2,
+     "why": "Infrastructure as code."
+    },
+    {
+     "skill": "Shell Scripting",
+     "weight": 2,
+     "why": "Automation."
+    },
+    {
+     "skill": "Python",
+     "weight": 1,
+     "why": "Scripting and tooling."
+    },
+    {
+     "skill": "Git",
+     "weight": 2,
+     "why": "Version control."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+# Optional: spaCy gives better evidence sentences and a name fallback. The app works without it.
+spacy>=3.7,<4.0
+# Optional: only for running the tests with pytest (unittest works without it)
+pytest>=8.0

@@ -1,0 +1,920 @@
+{
+ "skills": {
+  "Python": {
+   "category": "Programming",
+   "aliases": [
+    "python3",
+    "py"
+   ],
+   "related": [
+    "Flask",
+    "Django",
+    "Pandas",
+    "NumPy"
+   ]
+  },
+  "Java": {
+   "category": "Programming",
+   "aliases": [
+    "core java",
+    "j2se"
+   ],
+   "related": [
+    "Object-Oriented Programming"
+   ]
+  },
+  "C++": {
+   "category": "Programming",
+   "aliases": [
+    "cpp",
+    "c plus plus"
+   ],
+   "related": [
+    "Object-Oriented Programming",
+    "Data Structures"
+   ]
+  },
+  "JavaScript": {
+   "category": "Programming",
+   "aliases": [
+    "js",
+    "ecmascript",
+    "es6",
+    "vanilla js"
+   ],
+   "related": [
+    "Node.js",
+    "React"
+   ]
+  },
+  "SQL": {
+   "category": "Programming",
+   "aliases": [
+    "structured query language",
+    "t-sql",
+    "pl/sql",
+    "sql queries"
+   ],
+   "related": [
+    "MySQL",
+    "PostgreSQL",
+    "Databases"
+   ]
+  },
+  "Data Structures": {
+   "category": "Programming",
+   "aliases": [
+    "data structure",
+    "dsa",
+    "data structures and algorithms"
+   ],
+   "related": [
+    "Algorithms"
+   ]
+  },
+  "Algorithms": {
+   "category": "Programming",
+   "aliases": [
+    "algorithm",
+    "algorithm design"
+   ],
+   "related": [
+    "Data Structures"
+   ]
+  },
+  "Object-Oriented Programming": {
+   "category": "Programming",
+   "aliases": [
+    "oop",
+    "object oriented programming",
+    "object oriented"
+   ],
+   "related": [
+    "Java",
+    "C++"
+   ]
+  },
+  "Shell Scripting": {
+   "category": "Programming",
+   "aliases": [
+    "bash",
+    "bash scripting",
+    "shell script",
+    "powershell"
+   ],
+   "related": [
+    "Linux"
+   ]
+  },
+  "Artificial Intelligence": {
+   "category": "AI & Machine Learning",
+   "aliases": [
+    "ai",
+    "artificial intelligence"
+   ],
+   "related": [
+    "Machine Learning",
+    "Deep Learning"
+   ]
+  },
+  "Machine Learning": {
+   "category": "AI & Machine Learning",
+   "aliases": [
+    "ml",
+    "machine-learning",
+    "supervised learning",
+    "unsupervised learning",
+    "regression",
+    "classification",
+    "random forest",
+    "decision tree",
+    "decision trees"
+   ],
+   "related": [
+    "Scikit-learn",
+    "Deep Learning",
+    "Model Evaluation",
+    "Feature Engineering"
+   ]
+  },
+  "Deep Learning": {
+   "category": "AI & Machine Learning",
+   "aliases": [
+    "dl",
+    "deep-learning",
+    "cnn",
+    "convolutional neural network",
+    "rnn",
+    "lstm",
+    "transformers"
+   ],
+   "related": [
+    "Neural Networks",
+    "TensorFlow",
+    "PyTorch"
+   ]
+  },
+  "Neural Networks": {
+   "category": "AI & Machine Learning",
+   "aliases": [
+    "neural network",
+    "ann",
+    "artificial neural network",
+    "artificial neural networks"
+   ],
+   "related": [
+    "Deep Learning"
+   ]
+  },
+  "NLP": {
+   "category": "AI & Machine Learning",
+   "aliases": [
+    "natural language processing",
+    "nlp",
+    "text mining",
+    "spacy",
+    "nltk",
+    "text classification",
+    "sentiment analysis"
+   ],
+   "related": [
+    "Machine Learning"
+   ]
+  },
+  "Computer Vision": {
+   "category": "AI & Machine Learning",
+   "aliases": [
+    "opencv",
+    "image processing",
+    "object detection",
+    "image classification"
+   ],
+   "related": [
+    "Deep Learning"
+   ]
+  },
+  "TensorFlow": {
+   "category": "AI & Machine Learning",
+   "aliases": [
+    "tensorflow",
+    "tf",
+    "keras"
+   ],
+   "related": [
+    "PyTorch",
+    "Deep Learning"
+   ]
+  },
+  "PyTorch": {
+   "category": "AI & Machine Learning",
+   "aliases": [
+    "pytorch",
+    "torch"
+   ],
+   "related": [
+    "TensorFlow",
+    "Deep Learning"
+   ]
+  },
+  "Scikit-learn": {
+   "category": "AI & Machine Learning",
+   "aliases": [
+    "scikit learn",
+    "sklearn",
+    "scikit-learn"
+   ],
+   "related": [
+    "Machine Learning"
+   ]
+  },
+  "Model Evaluation": {
+   "category": "AI & Machine Learning",
+   "aliases": [
+    "model evaluation",
+    "cross validation",
+    "cross-validation",
+    "confusion matrix",
+    "precision and recall",
+    "f1 score",
+    "roc auc",
+    "hyperparameter tuning"
+   ],
+   "related": [
+    "Machine Learning",
+    "Scikit-learn"
+   ]
+  },
+  "Feature Engineering": {
+   "category": "AI & Machine Learning",
+   "aliases": [
+    "feature engineering",
+    "feature selection",
+    "feature extraction"
+   ],
+   "related": [
+    "Data Cleaning",
+    "Machine Learning"
+   ]
+  },
+  "Mathematics": {
+   "category": "Mathematics & Statistics",
+   "aliases": [
+    "maths",
+    "math",
+    "discrete mathematics",
+    "discrete math"
+   ],
+   "related": [
+    "Statistics",
+    "Linear Algebra",
+    "Calculus",
+    "Probability"
+   ]
+  },
+  "Statistics": {
+   "category": "Mathematics & Statistics",
+   "aliases": [
+    "statistical analysis",
+    "statistical",
+    "hypothesis testing",
+    "descriptive statistics",
+    "inferential statistics"
+   ],
+   "related": [
+    "Probability",
+    "Data Analysis"
+   ]
+  },
+  "Linear Algebra": {
+   "category": "Mathematics & Statistics",
+   "aliases": [
+    "linear algebra",
+    "matrices",
+    "vectors"
+   ],
+   "related": [
+    "Mathematics",
+    "NumPy"
+   ]
+  },
+  "Probability": {
+   "category": "Mathematics & Statistics",
+   "aliases": [
+    "probability theory",
+    "probabilities"
+   ],
+   "related": [
+    "Statistics"
+   ]
+  },
+  "Calculus": {
+   "category": "Mathematics & Statistics",
+   "aliases": [
+    "differential calculus",
+    "multivariable calculus"
+   ],
+   "related": [
+    "Mathematics"
+   ]
+  },
+  "Data Analysis": {
+   "category": "Data Science & Analytics",
+   "aliases": [
+    "data analytics",
+    "data analysis",
+    "exploratory data analysis",
+    "eda",
+    "analyzing data",
+    "analysing data"
+   ],
+   "related": [
+    "Pandas",
+    "Excel",
+    "SQL",
+    "Statistics"
+   ]
+  },
+  "Data Visualization": {
+   "category": "Data Science & Analytics",
+   "aliases": [
+    "data visualisation",
+    "data visualization",
+    "dashboards",
+    "dashboarding",
+    "charts and graphs"
+   ],
+   "related": [
+    "Matplotlib",
+    "Power BI",
+    "Tableau"
+   ]
+  },
+  "Pandas": {
+   "category": "Data Science & Analytics",
+   "aliases": [
+    "pandas"
+   ],
+   "related": [
+    "NumPy",
+    "Data Analysis"
+   ]
+  },
+  "NumPy": {
+   "category": "Data Science & Analytics",
+   "aliases": [
+    "numpy"
+   ],
+   "related": [
+    "Pandas"
+   ]
+  },
+  "Matplotlib": {
+   "category": "Data Science & Analytics",
+   "aliases": [
+    "matplotlib",
+    "seaborn",
+    "plotly"
+   ],
+   "related": [
+    "Data Visualization"
+   ]
+  },
+  "Power BI": {
+   "category": "Data Science & Analytics",
+   "aliases": [
+    "power bi",
+    "powerbi",
+    "microsoft power bi"
+   ],
+   "related": [
+    "Tableau",
+    "Data Visualization"
+   ]
+  },
+  "Tableau": {
+   "category": "Data Science & Analytics",
+   "aliases": [
+    "tableau"
+   ],
+   "related": [
+    "Power BI",
+    "Data Visualization"
+   ]
+  },
+  "Excel": {
+   "category": "Data Science & Analytics",
+   "aliases": [
+    "microsoft excel",
+    "ms excel",
+    "excel",
+    "spreadsheets",
+    "pivot tables",
+    "vlookup"
+   ],
+   "related": [
+    "Data Analysis"
+   ]
+  },
+  "Data Cleaning": {
+   "category": "Data Science & Analytics",
+   "aliases": [
+    "data cleaning",
+    "data cleansing",
+    "data preprocessing",
+    "data pre-processing",
+    "data wrangling",
+    "data preparation"
+   ],
+   "related": [
+    "Pandas"
+   ]
+  },
+  "HTML": {
+   "category": "Web Development",
+   "aliases": [
+    "html5",
+    "html"
+   ],
+   "related": [
+    "CSS"
+   ]
+  },
+  "CSS": {
+   "category": "Web Development",
+   "aliases": [
+    "css3",
+    "css",
+    "sass",
+    "scss"
+   ],
+   "related": [
+    "HTML",
+    "Bootstrap"
+   ]
+  },
+  "Bootstrap": {
+   "category": "Web Development",
+   "aliases": [
+    "bootstrap",
+    "bootstrap 5",
+    "tailwind",
+    "tailwind css"
+   ],
+   "related": [
+    "CSS"
+   ]
+  },
+  "Flask": {
+   "category": "Web Development",
+   "aliases": [
+    "flask"
+   ],
+   "related": [
+    "Django",
+    "Python"
+   ]
+  },
+  "Django": {
+   "category": "Web Development",
+   "aliases": [
+    "django",
+    "django rest framework",
+    "drf"
+   ],
+   "related": [
+    "Flask",
+    "Python"
+   ]
+  },
+  "React": {
+   "category": "Web Development",
+   "aliases": [
+    "react",
+    "reactjs",
+    "react.js",
+    "react js",
+    "next.js",
+    "nextjs"
+   ],
+   "related": [
+    "JavaScript"
+   ]
+  },
+  "Node.js": {
+   "category": "Web Development",
+   "aliases": [
+    "node.js",
+    "nodejs",
+    "node js",
+    "express.js",
+    "expressjs"
+   ],
+   "related": [
+    "JavaScript"
+   ]
+  },
+  "REST APIs": {
+   "category": "Web Development",
+   "aliases": [
+    "rest api",
+    "rest apis",
+    "restful api",
+    "restful apis",
+    "rest",
+    "api development",
+    "web services"
+   ],
+   "related": [
+    "Flask",
+    "Django",
+    "Node.js"
+   ]
+  },
+  "PHP": {
+   "category": "Web Development",
+   "aliases": [
+    "php",
+    "laravel"
+   ],
+   "related": []
+  },
+  "Responsive Design": {
+   "category": "Web Development",
+   "aliases": [
+    "responsive design",
+    "responsive web design",
+    "mobile-first",
+    "mobile first"
+   ],
+   "related": [
+    "CSS",
+    "Bootstrap"
+   ]
+  },
+  "MySQL": {
+   "category": "Databases",
+   "aliases": [
+    "mysql",
+    "mariadb"
+   ],
+   "related": [
+    "SQL"
+   ]
+  },
+  "PostgreSQL": {
+   "category": "Databases",
+   "aliases": [
+    "postgresql",
+    "postgres"
+   ],
+   "related": [
+    "SQL"
+   ]
+  },
+  "MongoDB": {
+   "category": "Databases",
+   "aliases": [
+    "mongodb",
+    "mongo db",
+    "nosql"
+   ],
+   "related": [
+    "Databases"
+   ]
+  },
+  "SQLite": {
+   "category": "Databases",
+   "aliases": [
+    "sqlite",
+    "sqlite3"
+   ],
+   "related": [
+    "SQL"
+   ]
+  },
+  "Databases": {
+   "category": "Databases",
+   "aliases": [
+    "database management",
+    "dbms",
+    "database design",
+    "rdbms",
+    "relational databases"
+   ],
+   "related": [
+    "SQL",
+    "MySQL",
+    "PostgreSQL"
+   ]
+  },
+  "AWS": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "amazon web services",
+    "aws",
+    "ec2",
+    "s3",
+    "aws lambda"
+   ],
+   "related": [
+    "Azure",
+    "Google Cloud"
+   ]
+  },
+  "Azure": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "microsoft azure",
+    "azure"
+   ],
+   "related": [
+    "AWS",
+    "Google Cloud"
+   ]
+  },
+  "Google Cloud": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "gcp",
+    "google cloud platform",
+    "google cloud"
+   ],
+   "related": [
+    "AWS",
+    "Azure"
+   ]
+  },
+  "Docker": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "docker",
+    "containerization",
+    "containers",
+    "dockerfile"
+   ],
+   "related": [
+    "Kubernetes"
+   ]
+  },
+  "Kubernetes": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "kubernetes",
+    "k8s",
+    "container orchestration"
+   ],
+   "related": [
+    "Docker"
+   ]
+  },
+  "Linux": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "linux",
+    "ubuntu",
+    "unix",
+    "linux administration"
+   ],
+   "related": [
+    "Shell Scripting"
+   ]
+  },
+  "CI/CD": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "ci/cd",
+    "cicd",
+    "ci cd",
+    "continuous integration",
+    "continuous deployment",
+    "github actions",
+    "jenkins",
+    "gitlab ci"
+   ],
+   "related": [
+    "Git",
+    "Docker"
+   ]
+  },
+  "Terraform": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "terraform",
+    "infrastructure as code",
+    "iac",
+    "ansible"
+   ],
+   "related": [
+    "CI/CD"
+   ]
+  },
+  "Networking": {
+   "category": "Cloud & DevOps",
+   "aliases": [
+    "computer networks",
+    "computer networking",
+    "tcp/ip",
+    "tcp ip",
+    "dns",
+    "routing and switching",
+    "networking",
+    "ccna"
+   ],
+   "related": [
+    "Network Security"
+   ]
+  },
+  "Network Security": {
+   "category": "Cybersecurity",
+   "aliases": [
+    "network security",
+    "firewalls",
+    "firewall",
+    "ids/ips",
+    "intrusion detection"
+   ],
+   "related": [
+    "Networking"
+   ]
+  },
+  "Cryptography": {
+   "category": "Cybersecurity",
+   "aliases": [
+    "cryptography",
+    "encryption",
+    "pki",
+    "ssl/tls"
+   ],
+   "related": []
+  },
+  "Penetration Testing": {
+   "category": "Cybersecurity",
+   "aliases": [
+    "penetration testing",
+    "pentesting",
+    "pen testing",
+    "pen-testing",
+    "metasploit",
+    "burp suite",
+    "nmap"
+   ],
+   "related": [
+    "Ethical Hacking",
+    "Vulnerability Assessment"
+   ]
+  },
+  "Ethical Hacking": {
+   "category": "Cybersecurity",
+   "aliases": [
+    "ethical hacking",
+    "ceh",
+    "kali linux",
+    "red team",
+    "red teaming"
+   ],
+   "related": [
+    "Penetration Testing"
+   ]
+  },
+  "Vulnerability Assessment": {
+   "category": "Cybersecurity",
+   "aliases": [
+    "vulnerability assessment",
+    "vulnerability scanning",
+    "nessus",
+    "vulnerability management"
+   ],
+   "related": [
+    "Penetration Testing"
+   ]
+  },
+  "SIEM": {
+   "category": "Cybersecurity",
+   "aliases": [
+    "siem",
+    "splunk",
+    "qradar",
+    "security monitoring",
+    "soc analyst",
+    "log analysis"
+   ],
+   "related": [
+    "Incident Response"
+   ]
+  },
+  "Incident Response": {
+   "category": "Cybersecurity",
+   "aliases": [
+    "incident response",
+    "incident handling",
+    "digital forensics",
+    "forensics",
+    "malware analysis"
+   ],
+   "related": [
+    "SIEM"
+   ]
+  },
+  "OWASP": {
+   "category": "Cybersecurity",
+   "aliases": [
+    "owasp",
+    "owasp top 10",
+    "web application security",
+    "web security",
+    "xss",
+    "sql injection"
+   ],
+   "related": [
+    "Penetration Testing"
+   ]
+  },
+  "Security Fundamentals": {
+   "category": "Cybersecurity",
+   "aliases": [
+    "information security",
+    "cybersecurity",
+    "cyber security",
+    "cia triad",
+    "security fundamentals",
+    "infosec"
+   ],
+   "related": [
+    "Network Security"
+   ]
+  },
+  "Git": {
+   "category": "Tools & Practices",
+   "aliases": [
+    "git",
+    "version control"
+   ],
+   "related": [
+    "GitHub"
+   ]
+  },
+  "GitHub": {
+   "category": "Tools & Practices",
+   "aliases": [
+    "github",
+    "gitlab",
+    "bitbucket"
+   ],
+   "related": [
+    "Git"
+   ]
+  },
+  "Communication": {
+   "category": "Soft Skills",
+   "aliases": [
+    "communication",
+    "communication skills",
+    "presentation skills",
+    "public speaking",
+    "written communication"
+   ],
+   "related": [
+    "Teamwork"
+   ]
+  },
+  "Problem Solving": {
+   "category": "Soft Skills",
+   "aliases": [
+    "problem solving",
+    "problem-solving",
+    "analytical thinking",
+    "critical thinking",
+    "analytical skills"
+   ],
+   "related": [
+    "Algorithms"
+   ]
+  },
+  "Teamwork": {
+   "category": "Soft Skills",
+   "aliases": [
+    "teamwork",
+    "team work",
+    "collaboration",
+    "team player",
+    "collaborative"
+   ],
+   "related": [
+    "Communication"
+   ]
+  },
+  "Leadership": {
+   "category": "Soft Skills",
+   "aliases": [
+    "leadership",
+    "team lead",
+    "team leader",
+    "led a team",
+    "team management"
+   ],
+   "related": [
+    "Teamwork"
+   ]
+  }
+ }
+}
