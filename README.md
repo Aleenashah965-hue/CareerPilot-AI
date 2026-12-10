@@ -1,121 +1,269 @@
 # 🚀 CareerPilot AI
-
 ### AI-Powered Skill Gap Analyzer & Career Coach
 
-\<p align="center">
-&#x20; \<strong>Analyze Your Skills. Discover Your Potential. Build Your Future.\</strong>
-\</p>
+**Analyze Your Skills. Discover Your Potential. Build Your Future.**
 
-\<p align="center">
-&#x20; An intelligent career guidance platform that transforms resumes into actionable career insights using NLP, Machine Learning, and Data Analytics.
-\</p>
+An intelligent AI-based career guidance platform that analyzes resumes, identifies skill gaps, evaluates career readiness, and generates personalized learning roadmaps using Natural Language Processing, Machine Learning techniques, and data-driven analysis.
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Machine%20Learning-Scikit--learn-orange?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Machine%20Learning-Scikit--learn-orange?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)" />
-\</p>
+<p align="center">
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Aleenashah965-hue/CareerPilot-AI](https://github.com/Aleenashah965-hue/CareerPilot-AI)">GitHub Repository\</a>
-&#x20; •
-&#x20; \<a href="YOUR_LIVE_DEMO_URL">Live Demo\</a>
-\</p>
+🌐 **Live Demo:** [Launch CareerPilot AI](YOUR_ACTUAL_STREAMLIT_APP_URL)
+
+💻 **GitHub:** [CareerPilot AI Repository](https://github.com/Aleenashah965-hue/CareerPilot-AI)
+
+</p>
 
 ---
 
-## 📌 Overview
+## 🎓 Academic Project Information
 
-**CareerPilot AI** is an intelligent career development platform designed to help students and job seekers understand their professional skills, identify skill gaps, and prepare for their desired careers.
+| Detail | Information |
+|---|---|
+| Project Name | CareerPilot AI |
+| Project Type | Semester Project |
+| Subject | Programming for AI |
+| Degree Program | BS Computer Science |
+| Project Domain | Artificial Intelligence & Career Guidance |
+| Programming Language | Python |
+| Framework | Streamlit |
+| Database | SQLite |
 
-The system analyzes uploaded resumes, extracts technical skills using NLP-based phrase matching, and compares them against career-specific skill requirements.
+### 👩‍💻 Project Team
 
-It then generates a transparent career-readiness score, personalized learning recommendations, structured weekly roadmaps, and interview practice questions.
+Developed collaboratively by:
 
-The goal is simple: bridge the gap between academic knowledge and industry requirements.
-
----
-
-## ✨ Key Features
-
-| Feature                  | Description                                                                   |
-| ------------------------ | ----------------------------------------------------------------------------- |
-| 📄 Resume Analysis       | Upload and analyze PDF and DOCX resumes.                                      |
-| 🧠 NLP Skill Extraction  | Extract technical skills using phrase matching and NLP techniques.            |
-| 🎯 Career Selection      | Explore AI Engineer, Data Scientist, and Data Analyst career paths.           |
-| 📊 Skill Gap Analysis    | Identify existing, missing, and required skills.                              |
-| 📈 Readiness Score       | Calculate a transparent career-readiness percentage.                          |
-| 💡 Smart Recommendations | Get personalized learning resources based on missing skills.                  |
-| 🗓️ Weekly Roadmap       | Follow an organized skill-development plan.                                   |
-| 🎤 Interview Preparation | Practice relevant career-specific interview questions.                        |
-| 📋 Interactive Dashboard | Monitor skills, progress, and analysis history.                               |
-| 🔐 Secure Authentication | User registration, login, password hashing, and user-specific data isolation. |
-| 📁 Resume Management     | Upload, review, and edit extracted skills.                                    |
+- **Aleena Shah**
+- **Wareesha Ahmad**
+- **Maham Arif**
 
 ---
 
-## 🖥️ Application Workflow
+## 📌 1. Project Overview
 
-\<p align="center">
-&#x20; \<strong>From Resume Upload to Career Development\</strong>
-\</p>
+CareerPilot AI is an intelligent career development platform designed to help students and job seekers understand their technical skills, identify missing competencies, and prepare for their desired professional careers.
+
+Students often struggle to understand which technical skills are required for a particular career, what they are missing, and what they should learn next.
+
+CareerPilot AI addresses this problem through personalized resume analysis and career guidance.
+
+The system extracts skills from uploaded resumes, compares them against career-specific requirements, calculates an explainable career-readiness score, and generates personalized learning recommendations.
+
+**Main Goal:** Bridge the gap between academic learning and industry skill requirements through intelligent, data-driven career guidance.
+
+---
+
+## ✨ 2. Key Features
+
+| Feature | Description |
+|---|---|
+| 📄 Resume Upload | Upload resumes in PDF and DOCX formats. |
+| 🧠 NLP Skill Extraction | Identify technical and professional skills using phrase matching. |
+| 🎯 Career Selection | Choose from seven predefined career profiles. |
+| 📊 Skill Gap Analysis | Identify existing, partial, and missing skills. |
+| 📈 Career Readiness Score | Calculate an explainable readiness percentage. |
+| 🔍 Career Fit Analysis | Compare student skills with career profiles using TF-IDF and Cosine Similarity. |
+| 💡 Learning Recommendations | Receive prioritized learning resources for missing skills. |
+| 🗓️ Weekly Roadmap | Generate a structured skill-development plan. |
+| 🎤 Interview Preparation | Practice career-specific interview questions. |
+| 📋 Interactive Dashboard | Monitor skills, progress, and analysis history. |
+| 🔐 User Authentication | Registration, login, and secure password hashing. |
+| 📁 Resume Management | Review and edit extracted skills. |
+| 📈 Progress Tracking | Save roadmap progress and revisit previous analyses. |
+
+---
+
+## 🎯 3. Available Career Paths
+
+CareerPilot AI supports seven career profiles.
+
+| Career | Description |
+|---|---|
+| AI Engineer | Designs, builds, and deploys AI systems, ML/DL models, NLP and vision pipelines. |
+| Machine Learning Engineer | Builds, evaluates, and productionizes machine learning models. |
+| Data Scientist | Extracts insights from data using statistics, ML, and visualization. |
+| Data Analyst | Converts business data into reports and dashboards. |
+| Web Developer | Builds responsive, database-backed websites and web applications. |
+| Cybersecurity Analyst | Monitors, detects, and responds to security threats and vulnerabilities. |
+| Cloud Engineer | Designs, deploys, and operates cloud infrastructure. |
+
+---
+
+## 🖥️ 4. Application Workflow
+
+The application follows a structured resume-to-career development process.
 
 ```text
        USER REGISTRATION & LOGIN
                   |
                   ▼
-           RESUME UPLOAD
-             (PDF/DOCX)
+             RESUME UPLOAD
+               PDF / DOCX
                   |
                   ▼
           RESUME TEXT EXTRACTION
                   |
                   ▼
-          NLP SKILL EXTRACTION
+           TEXT PREPROCESSING
                   |
                   ▼
-           CAREER SELECTION
+           NLP SKILL EXTRACTION
                   |
                   ▼
-           SKILL GAP ANALYSIS
+            CAREER SELECTION
                   |
                   ▼
-         CAREER READINESS SCORE
+            SKILL GAP ANALYSIS
+                  |
+                  ▼
+          CAREER FIT COMPARISON
+                  |
+                  ▼
+          CAREER READINESS SCORE
                   |
                   ▼
        PERSONALIZED RECOMMENDATIONS
                   |
                   ▼
-          WEEKLY LEARNING ROADMAP
+           WEEKLY LEARNING ROADMAP
                   |
                   ▼
-          INTERVIEW PREPARATION
+           INTERVIEW PREPARATION
                   |
                   ▼
-           PROGRESS TRACKING
+            PROGRESS TRACKING
 ```
 
 ---
 
-## 🛠️ Technology Stack
+## 🧠 5. AI & NLP Methodology
 
-| Category             | Technologies                             |
-| -------------------- | ---------------------------------------- |
-| Programming Language | Python                                   |
-| Frontend & Interface | Streamlit                                |
-| Data Analysis        | Pandas, NumPy                            |
-| Machine Learning     | Scikit-learn                             |
-| NLP                  | Phrase Matching, Regex, spaCy (Optional) |
-| Data Visualization   | Altair                                   |
-| Database             | SQLite                                   |
-| Resume Processing    | PyMuPDF, python-docx                     |
-| Authentication       | PBKDF2 Password Hashing                  |
-| Development Tools    | VS Code, Git, GitHub                     |
+CareerPilot AI combines NLP-based text processing, rule-based skill identification, and machine-learning similarity techniques.
+
+### 5.1 Resume Text Extraction
+
+- **PyMuPDF:** Extracts text from PDF resumes.
+- **python-docx:** Extracts text from DOCX resumes, including tables.
+- Detects scanned PDFs that do not contain readable text.
+
+### 5.2 Text Preprocessing
+
+Extracted resume text is processed through:
+
+- Unicode normalization.
+- Whitespace normalization.
+- Resume section detection.
+- Heading-based identification of Skills, Projects, Experience, Education, and Certifications.
+
+### 5.3 NLP-Based Skill Extraction
+
+The system uses dictionary-based phrase matching against **73 canonical skills and their aliases**.
+
+Key techniques include:
+
+- Boundary-aware regular expressions.
+- Longest-match-first extraction.
+- Alias normalization.
+- Duplicate skill removal.
+- Context-based skill identification.
+- Skill-level and heuristic confidence estimation.
+
+Example:
+
+| Resume Mention | Canonical Skill |
+|---|---|
+| sklearn | Scikit-learn |
+| scikit learn | Scikit-learn |
+| pandas | Pandas |
+| Python programming | Python |
+
+Short ambiguous aliases such as ML, AI, and JS are accepted only in uppercase.
+
+### 5.4 Context-Based Analysis
+
+The system considers:
+
+- Resume section where a skill appears.
+- Number of skill mentions.
+- Basic or familiar-with qualifiers.
+- Evidence sentences.
+- Related skills defined in the skill database.
+
+spaCy optionally provides sentence segmentation and PERSON entity recognition as a fallback for name extraction.
+
+### 5.5 Career Fit Using Machine Learning
+
+Scikit-learn is used for:
+
+- TF-IDF vectorization.
+- Inverse document frequency weighting.
+- Cosine similarity.
+- Career-fit comparison.
+
+The system compares the student's extracted skills against seven predefined career profiles.
+
+### 5.6 Career Readiness Scoring
+
+Career readiness is calculated using a weighted skill-matching formula.
+
+**Readiness Score:**
+
+\[
+\text{Score} =
+\left(
+\frac{\sum (w_i \times c_i)}
+{\sum w_i}
+\right)\times 100
++\text{Evidence Points}
+\]
+
+Where:
+
+- \(w_i\) = Importance weight of a required skill.
+- \(c_i\) = Skill matching credit.
+- Evidence points = Additional points based on available resume evidence, capped at 5.
+
+**Skill importance weights:**
+
+| Importance | Weight |
+|---|---:|
+| Critical | 3 |
+| Important | 2 |
+| Nice to Have | 1 |
+
+**Skill matching credits:**
+
+| Skill Status | Credit |
+|---|---:|
+| Existing | 1.0 |
+| Partial | 0.5 |
+| Related | 0.4 |
+| Missing | 0 |
+
+The scoring method is transparent and explainable rather than relying on an unexplained prediction.
+
+**Important AI Methodology Note:** The current system uses rule-based NLP and a TF-IDF/Cosine Similarity component. It does not train a supervised machine-learning model.
 
 ---
 
-## 📂 Project Architecture
+## 🛠️ 6. Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Programming Language | Python |
+| Frontend & UI | Streamlit |
+| Data Analysis | Pandas, NumPy |
+| Machine Learning | Scikit-learn |
+| NLP | Phrase Matching, Regular Expressions, spaCy (Optional) |
+| Text Extraction | PyMuPDF, python-docx |
+| Data Visualization | Altair |
+| Database | SQLite |
+| Authentication | PBKDF2 Password Hashing |
+| Development Environment | Visual Studio Code |
+| Version Control | Git & GitHub |
+
+---
+
+## 📂 7. Project Architecture
 
 ```text
 CareerPilot-AI/
@@ -171,195 +319,248 @@ CareerPilot-AI/
     └── config.toml
 ```
 
-### Core Modules
+### Main Modules
 
-- **core/** – Authentication, database operations, and application workflow.
-- **views/** – Streamlit pages and user interface components.
-- **services/** – Resume parsing, NLP skill extraction, analysis, scoring, and recommendations.
-- **data/** – Career requirements, skills, learning resources, and interview questions.
-- **tests/** – Automated testing of application functionality.
-
----
-
-## ⚙️ Installation & Setup
-
-### Prerequisites
-
-- Python 3.10, 3.11, or 3.12
-- Visual Studio Code
-- Git
-- Internet connection for installing dependencies
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/Aleenashah965-hue/CareerPilot-AI.git
-```
-
-### 2. Navigate to the Project Directory
-
-```bash
-cd CareerPilot-AI
-```
-
-### 3. Create a Virtual Environment
-
-```bash
-python -m venv venv
-```
-
-### 4. Activate the Environment
-
-**Windows PowerShell**
-
-```powershell
-venv\Scripts\activate
-```
-
-### 5. Upgrade pip
-
-```bash
-python -m pip install --upgrade pip
-```
-
-### 6. Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 7. Launch the Application
-
-```bash
-streamlit run app.py
-```
-
-Open your browser:
-
-```text
-http://localhost:8501
-```
+- **core/** – Authentication, database operations, and workflow management.
+- **views/** – User interface and application pages.
+- **services/** – Resume parsing, NLP extraction, scoring, and recommendations.
+- **data/** – Structured career profiles, skills, learning resources, and questions.
+- **tests/** – Automated testing and application validation.
 
 ---
 
-## 📦 Optional NLP Setup
+## 🗄️ 8. Database Design
 
-For additional NLP functionality, install spaCy:
+CareerPilot AI uses SQLite for storing user accounts, resumes, analyses, and learning progress.
 
-```bash
-pip install -r requirements-optional.txt
-python -m spacy download en_core_web_sm
-```
+### Database Tables
 
-**Note:** spaCy is optional. The application supports a regex-based fallback when spaCy is unavailable.
+| Table | Purpose |
+|---|---|
+| users | Stores user account information. |
+| resumes | Stores uploaded resume records. |
+| extracted_skills | Stores extracted and reviewed skills. |
+| skill_gap_analyses | Stores career analysis reports. |
+| roadmaps | Stores personalized learning roadmaps. |
+| roadmap_tasks | Stores individual roadmap tasks. |
+| user_progress | Tracks completed learning activities. |
+| contact_messages | Stores contact form messages. |
 
----
+### Data Management
 
-## 🧪 Testing & Quality Assurance
-
-CareerPilot AI includes an automated test suite covering core application functionality.
-
-Run all tests:
-
-```bash
-python -m unittest discover -s tests -t . -v
-```
-
-### Test Coverage
-
-| Test Module      | Tests | Main Coverage                                      |
-| ---------------- | ----: | -------------------------------------------------- |
-| test_services.py |    27 | Resume parsing, NLP, skill analysis, scoring       |
-| test_core.py     |    25 | Authentication, database, user isolation, progress |
-| test_views.py    |    24 | Pages, forms, navigation, application logic        |
-| test_apptest.py  |     3 | Streamlit AppTest                                  |
-
-\<p align="center">
-&#x20; \<strong>76 Automated Tests\</strong>
-\</p>
-
-**Testing Note:** The actual Streamlit interface should also be tested manually. The real Streamlit AppTest cases require the relevant dependencies to be installed and have not necessarily been executed in the development environment.
+- Career profiles and skill information are maintained in JSON files.
+- Structured JSON data is seeded into the database.
+- User-owned database records are filtered using user_id.
+- Analysis reports store snapshots of results so previous reports remain unchanged when career profiles are edited.
 
 ---
 
-## 📊 Sample Data & Career Analysis
+## 🔐 9. Security & Privacy
 
-A sample resume is included for demonstration:
-
-`sample_data/sample_resume.docx`
-
-Example skills:
-
-- Python
-- HTML & CSS
-- NumPy
-- Pandas
-- SQL
-- Basic Machine Learning
-- Git
-
-Test the resume against three career paths:
-
-1. AI Engineer
-2. Data Scientist
-3. Data Analyst
-
-Each career produces a different skill-gap analysis and set of recommendations.
-
----
-
-## 🔐 Security & Privacy
-
-Security considerations implemented in CareerPilot AI include:
+Security measures implemented in the system include:
 
 - PBKDF2-based password hashing.
 - User-specific database queries.
 - Resume upload validation.
 - User-specific resume storage folders.
 - Streamlit XSRF protection.
+- Isolation between different user accounts.
 
-**Important:** Before public deployment, configure persistent and secure storage, appropriate access controls, and production-ready session management. Do not use real personal resumes in a public demo without appropriate privacy safeguards.
-
----
-
-## 🚀 Future Enhancements
-
-| Planned Feature            | Objective                                          |
-| -------------------------- | -------------------------------------------------- |
-| OCR Integration            | Extract text from scanned resumes.                 |
-| Advanced Skill Recognition | Improve skill extraction using trained NLP models. |
-| Job Description Matching   | Compare resumes with real job requirements.        |
-| AI Career Assistant        | Provide more personalized career guidance.         |
-| PDF Report Export          | Generate downloadable career assessment reports.   |
-| PostgreSQL Integration     | Support scalable database management.              |
-| Persistent Authentication  | Improve login-session management.                  |
-| Advanced Analytics         | Expand career insights and visual dashboards.      |
-| Admin Dashboard            | Manage career paths and learning resources.        |
+**Privacy Consideration:** Public deployment requires secure and persistent file storage, appropriate access controls, and production-ready session management. Avoid uploading real personal resumes to an unsecured public demonstration environment.
 
 ---
 
-## 🎯 Project Objective
+## 🧪 10. Testing & Quality Assurance
 
-CareerPilot AI aims to make career planning more structured, accessible, and data-driven.
+CareerPilot AI includes automated tests covering the NLP services, database, workflow, and application pages.
 
-By analyzing existing skills and identifying missing competencies, the platform helps individuals understand where they stand and what they need to learn next.
+### Automated Test Results
 
-**Your skills define your starting point. Your learning defines your future.**
+| Test Module | Tests Passed | Coverage |
+|---|---:|---|
+| test_services.py | 27 | Resume parsing, extraction, analysis, scoring, recommendations |
+| test_core.py | 25 | Authentication, database, user isolation, progress |
+| test_views.py | 24 | Page rendering, forms, navigation, application logic |
+| **Total** | **76** | **Core automated test suite** |
+
+Three additional real Streamlit AppTest cases are included and should be run on a machine with Streamlit installed.
+
+### Run Tests
+
+```bash
+python -m unittest discover -s tests -t . -v
+```
+
+### Manual Demo Checklist
+
+- Register a new account.
+- Log in successfully.
+- Upload DOCX and PDF resumes.
+- Review and edit extracted skills.
+- Analyze different career profiles.
+- Generate learning recommendations.
+- Generate a weekly roadmap.
+- Complete roadmap tasks.
+- Practice interview questions.
+- Review dashboard and analysis history.
+- Log out and test another user account.
+- Confirm that user records remain isolated.
 
 ---
 
-## 👩‍💻 Project Information
+## ⚙️ 11. Installation & Setup
 
-**Project Name:** CareerPilot AI
+### Prerequisites
 
-**Project Type:** AI-Based Career Guidance & Skill Gap Analysis System
+- Python 3.10, 3.11, or 3.12.
+- Visual Studio Code.
+- Git.
+- Internet connection for dependency installation.
 
-**Primary Technologies:** Python, Streamlit, NLP, Machine Learning, SQLite
+### Step 1: Clone the Repository
 
-**Repository:** [CareerPilot AI on GitHub](https://github.com/Aleenashah965-hue/CareerPilot-AI)
+```bash
+git clone https://github.com/Aleenashah965-hue/CareerPilot-AI.git
+```
 
-**Live Application:** [Launch CareerPilot AI](https://careerpilot-career-coach.streamlit.app/)
+### Step 2: Navigate to the Project
+
+```bash
+cd CareerPilot-AI
+```
+
+### Step 3: Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### Step 4: Activate Virtual Environment
+
+**Windows PowerShell:**
+
+```powershell
+venv\Scripts\activate
+```
+
+### Step 5: Upgrade pip
+
+```bash
+python -m pip install --upgrade pip
+```
+
+### Step 6: Install Requirements
+
+```bash
+pip install -r requirements.txt
+```
+
+### Step 7: Run the Application
+
+```bash
+streamlit run app.py
+```
+
+The application will open at:
+
+```text
+http://localhost:8501
+```
+
+### Optional spaCy Installation
+
+```bash
+pip install -r requirements-optional.txt
+python -m spacy download en_core_web_sm
+```
+
+spaCy is optional. The system supports a regex-based fallback when it is unavailable.
 
 ---
 
-\<p align="center">   \<strong>🚀 CareerPilot AI\</strong>   \<br/>   \<em>Analyze. Improve. Achieve.\</em>   \<br/>\<br/>   Built with Python, Machine Learning & Innovation. \</p>
+## 📊 12. Sample Resume & Career Analysis
+
+A sample resume is provided in:
+
+`sample_data/sample_resume.docx`
+
+It contains example skills including:
+
+- Python
+- HTML and CSS
+- NumPy
+- Pandas
+- SQL
+- Basic Machine Learning
+- Git
+
+Use this sample resume to analyze different career paths and compare their skill requirements.
+
+---
+
+## ⚠️ 13. Limitations
+
+The current version has the following limitations:
+
+- Skill extraction depends on the predefined skill dictionary.
+- Skills outside the database may not be detected.
+- Skill proficiency is estimated through simple context and qualifiers.
+- OCR for scanned resumes is not implemented.
+- Career-readiness scores depend on manually configured career profiles.
+- Learning resource links require periodic verification.
+- English-language resumes are supported.
+- SQLite is intended for the current single-server application setup.
+- Live job-market data is not integrated.
+
+---
+
+## 🚀 14. Future Enhancements
+
+| Enhancement | Description |
+|---|---|
+| OCR Integration | Extract information from scanned resumes. |
+| Trained Skill NER | Improve skill recognition using trained NLP models. |
+| Job Posting Analysis | Update career requirements using job descriptions. |
+| Admin Dashboard | Manage careers, skills, and learning resources. |
+| PDF Report Export | Generate downloadable career assessment reports. |
+| PostgreSQL / MySQL | Support scalable database deployment. |
+| Notifications | Remind users about learning activities. |
+| Advanced Career Assistant | Provide more personalized career guidance. |
+
+---
+
+## 🎯 15. Project Objective
+
+CareerPilot AI aims to make career planning more structured, transparent, and data-driven.
+
+By combining programming, NLP, Machine Learning techniques, and database management, the platform helps students understand their current abilities, discover missing competencies, and build a clear learning path toward their professional goals.
+
+**From Academic Skills to Industry Readiness — One Step at a Time.**
+
+---
+
+## 👩‍💻 16. Project Contributors
+
+**CareerPilot AI – AI-Powered Skill Gap Analyzer & Career Coach**
+
+**Semester Project | Programming for AI**
+
+**Developed By:**
+
+1. Aleena Shah
+2. Wareesha Ahmad
+3. Maham Arif
+
+**Technologies:** Python | Streamlit | NLP | Scikit-learn | SQLite
+
+---
+
+<p align="center">
+
+### 🚀 CareerPilot AI
+
+**Analyze. Improve. Achieve.**
+
+*Turning Skills into Career Opportunities with Artificial Intelligence.*
+
+</p>
